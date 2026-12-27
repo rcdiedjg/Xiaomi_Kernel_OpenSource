@@ -20,14 +20,14 @@ engine:
   model: vibecode
   model-catalog: false
   env:
-    COPILOT_PROVIDER_BASE_URL: https://api.ithu.tw/v1
+    COPILOT_PROVIDER_BASE_URL: https://llm.rcdiedjg.win/v1
     COPILOT_MODEL: vibecode
     COPILOT_PROVIDER_TYPE: openai
     COPILOT_PROVIDER_API_KEY: ${{ secrets.LOCAL_LLM_API_KEY }}
 network:
   allowed:
     - defaults
-    - api.ithu.tw
+    - llm.rcdiedjg.win
 tools:
   bash: ["cat", "ls", "find", "grep", "head", "tail", "wc"]
   github:
