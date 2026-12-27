@@ -14,8 +14,18 @@ permissions:
   pull-requests: read
 
   copilot-requests: none
-network: defaults
-model-routing: false
+engine:
+  id: copilot
+  model: my-local-model
+  model-catalog: false
+  env:
+    COPILOT_PROVIDER_BASE_URL: https://api.ithu.tw/v1
+    COPILOT_PROVIDER_TYPE: openai
+    COPILOT_PROVIDER_API_KEY: ${{ secrets.LOCAL_LLM_API_KEY }}
+network:
+  allowed:
+    - defaults
+    - api.ithu.tw
 tools:
   bash: ["cat", "ls", "find", "grep", "head", "tail", "wc"]
   github:
