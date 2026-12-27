@@ -17,6 +17,7 @@ permissions:
 
 engine:
   id: copilot
+  model: vibecode
   model-catalog: false
   env:
     COPILOT_PROVIDER_BASE_URL: https://api.ithu.tw/v1
