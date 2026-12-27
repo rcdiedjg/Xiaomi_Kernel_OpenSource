@@ -15,7 +15,7 @@ permissions:
 
   copilot-requests: none
 network: defaults
-
+model-routing: false
 tools:
   bash: ["cat", "ls", "find", "grep", "head", "tail", "wc"]
   github:
