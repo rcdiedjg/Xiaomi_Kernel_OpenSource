@@ -6,7 +6,6 @@ description: |
   and project recommendations.
 
 on:
-  schedule: every 10m
   workflow_dispatch:
 
 permissions:
