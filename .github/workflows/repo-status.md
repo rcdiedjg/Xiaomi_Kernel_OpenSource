@@ -14,12 +14,13 @@ permissions:
   pull-requests: read
 
   copilot-requests: none
+
 engine:
   id: copilot
-  model: my-local-model
   model-catalog: false
   env:
     COPILOT_PROVIDER_BASE_URL: https://api.ithu.tw/v1
+    COPILOT_MODEL: vibecode
     COPILOT_PROVIDER_TYPE: openai
     COPILOT_PROVIDER_API_KEY: ${{ secrets.LOCAL_LLM_API_KEY }}
 network:
