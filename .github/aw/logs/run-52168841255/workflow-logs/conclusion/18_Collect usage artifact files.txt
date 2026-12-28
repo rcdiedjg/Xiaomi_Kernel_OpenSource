@@ -1,0 +1,60 @@
+﻿2026-12-27T20:49:19.7697904Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/collect_usage_artifact_files.sh"
+2026-12-27T20:49:19.7699308Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/collect_usage_artifact_files.sh"[0m
+2026-12-27T20:49:19.7708571Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:49:19.7709193Z env:
+2026-12-27T20:49:19.7709710Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:49:19.7710327Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:49:19.7710933Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:49:19.7711519Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:49:19.7713108Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:49:19.7787998Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:49:19.7788833Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:49:19.7789436Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:49:19.7790162Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:49:19.7790995Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:49:19.7792263Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T20:49:19.7795615Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T20:49:19.7797516Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T20:49:19.7798676Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:49:19.7800612Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:49:19.7801801Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:49:19.7802625Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 89888bfc7dfa4976
+2026-12-27T20:49:19.7803337Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404551136
+2026-12-27T20:49:19.7803992Z ##[endgroup]
+2026-12-27T20:49:19.8593172Z Usage artifact source file status:
+2026-12-27T20:49:19.8626272Z FOUND: /tmp/gh-aw/aw_info.json
+2026-12-27T20:49:19.8661421Z FOUND: /tmp/gh-aw/runtime/aw_info.json
+2026-12-27T20:49:19.8698680Z FOUND: /tmp/gh-aw/agent/aw_info.json
+2026-12-27T20:49:19.8699760Z MISSING: /tmp/gh-aw/aw-info.jsonl
+2026-12-27T20:49:19.8700660Z MISSING: /tmp/gh-aw/agent_usage.json
+2026-12-27T20:49:19.8701480Z MISSING: /tmp/gh-aw/agent_usage.jsonl
+2026-12-27T20:49:19.8940408Z FOUND: /tmp/gh-aw/agent/harness_retry.json
+2026-12-27T20:49:19.8941915Z MISSING: /tmp/gh-aw/threat-detection/detection_harness_retry.json
+2026-12-27T20:49:19.8942986Z MISSING: /tmp/gh-aw/detection_usage.jsonl
+2026-12-27T20:49:19.8943954Z MISSING: /tmp/gh-aw/threat-detection/detection_usage.jsonl
+2026-12-27T20:49:19.8944867Z MISSING: /tmp/gh-aw/evals/evals.jsonl
+2026-12-27T20:49:19.8945705Z MISSING: /tmp/gh-aw/evals/evals_status.json
+2026-12-27T20:49:19.8946748Z MISSING: /tmp/gh-aw/evals/evals_token_usage.jsonl
+2026-12-27T20:49:19.8978207Z MISSING: /tmp/gh-aw/evals/execution.json
+2026-12-27T20:49:19.8979192Z MISSING: /tmp/gh-aw/evals/evals/execution.json
+2026-12-27T20:49:19.8980033Z MISSING: /tmp/gh-aw/experiments/state.jsonl
+2026-12-27T20:49:19.8980751Z MISSING: /tmp/gh-aw/experiments/state.json
+2026-12-27T20:49:19.8981487Z MISSING: /tmp/gh-aw/experiments/assignments.json
+2026-12-27T20:49:19.9009094Z FOUND: /tmp/gh-aw/github_rate_limits.jsonl
+2026-12-27T20:49:19.9079540Z FOUND: /tmp/gh-aw/safe-output-items.jsonl
+2026-12-27T20:49:19.9080740Z MISSING: /tmp/gh-aw/sandbox/firewall-audit-logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:49:19.9081944Z MISSING: /tmp/gh-aw/sandbox/firewall-audit-logs/api-proxy-logs/model-routing.jsonl
+2026-12-27T20:49:19.9141076Z FOUND: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:49:19.9198700Z FOUND: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/model-routing.jsonl
+2026-12-27T20:49:19.9202491Z MISSING: /tmp/gh-aw/sandbox/firewall/audit/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:49:19.9203827Z MISSING: /tmp/gh-aw/sandbox/firewall/audit/api-proxy-logs/model-routing.jsonl
+2026-12-27T20:49:19.9356388Z MISSING: /tmp/gh-aw/threat-detection/sandbox/firewall-audit-logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:49:19.9358683Z MISSING: /tmp/gh-aw/threat-detection/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:49:19.9360159Z MISSING: /tmp/gh-aw/threat-detection/sandbox/firewall/audit/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:49:20.0614346Z /tmp/gh-aw/usage/agent/execution.json
+2026-12-27T20:49:20.0622458Z /tmp/gh-aw/usage/agent/harness_retry.json
+2026-12-27T20:49:20.0623474Z /tmp/gh-aw/usage/agent/model-routing.jsonl
+2026-12-27T20:49:20.0624373Z /tmp/gh-aw/usage/agent/token_usage.jsonl
+2026-12-27T20:49:20.0627838Z /tmp/gh-aw/usage/aw_info.json
+2026-12-27T20:49:20.0631444Z /tmp/gh-aw/usage/detection/token_usage.jsonl
+2026-12-27T20:49:20.0635598Z /tmp/gh-aw/usage/github_rate_limits.jsonl

@@ -1,0 +1,1 @@
+{"_schema":"model-routing/v0.29.23","timestamp":"2026-12-27T20:15:28.579Z","event":"model_routing","stage":"failure","objective":{"goal":"cost","mode":"auto"},"code":"provider_auth_failed","detail":"Authentication failed for the selected provider: HTTP 401 — token expired or invalid","catalogue_overlap":null,"latency_ms":1}

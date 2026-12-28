@@ -1,0 +1,77 @@
+﻿2026-12-27T20:15:33.0765793Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/print_firewall_logs.sh" --rootless
+2026-12-27T20:15:33.0766107Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/print_firewall_logs.sh" --rootless[0m
+2026-12-27T20:15:33.0796202Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:15:33.0796351Z env:
+2026-12-27T20:15:33.0796473Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:15:33.0796629Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:15:33.0796775Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:15:33.0796926Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:15:33.0797345Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:15:33.0797762Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:15:33.0797909Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:15:33.0798053Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:15:33.0798212Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:15:33.0798407Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:15:33.0798555Z   DEFAULT_BRANCH: selene-r-oss
+2026-12-27T20:15:33.0798697Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-27T20:15:33.0798839Z   GH_AW_ASSETS_BRANCH: 
+2026-12-27T20:15:33.0798973Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-27T20:15:33.0799139Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-27T20:15:33.0799318Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:15:33.0799472Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:15:33.0799616Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:15:33.0799766Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:15:33.0799911Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-27T20:15:33.0800056Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-27T20:15:33.0800199Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-27T20:15:33.0800344Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-27T20:15:33.0800485Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-27T20:15:33.0800623Z   GH_AW_PR_HEAD_REPO: 
+2026-12-27T20:15:33.0800755Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:15:33.0800897Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-27T20:15:33.0801041Z   GH_AW_WORKFLOW_ID_SANITIZED: repostatus
+2026-12-27T20:15:33.0801261Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-27T20:15:33.0801512Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:15:33.0801720Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 8d4e03a138f667ba
+2026-12-27T20:15:33.0801898Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402465282
+2026-12-27T20:15:33.0802082Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-NGGj2G
+2026-12-27T20:15:33.0802257Z   GH_AW_RUNTIME_TMP_ID: 66305:8796658:1001
+2026-12-27T20:15:33.0802422Z   TMPDIR: /tmp/gh-aw-runtime-NGGj2G
+2026-12-27T20:15:33.0802681Z   GH_AW_COPILOT_SDK_MCP_CONFIG_SHA256: 9808353f35b1333055a43fbab94bee33ad19f858394d5bff743356bd712720d5
+2026-12-27T20:15:33.0803028Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:15:33.0803283Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-27T20:15:33.0803473Z   AWF_LOGS_DIR: /tmp/gh-aw/sandbox/firewall/logs
+2026-12-27T20:15:33.0803636Z ##[endgroup]
+2026-12-27T20:15:33.4242822Z <details>
+2026-12-27T20:15:33.4243804Z <summary>Firewall Activity</summary>
+2026-12-27T20:15:33.4244135Z 
+2026-12-27T20:15:33.4244793Z ▼ 5 requests | 5 allowed | 0 blocked | 2 unique domains
+2026-12-27T20:15:33.4245024Z 
+2026-12-27T20:15:33.4245117Z | Domain | Allowed | Denied |
+2026-12-27T20:15:33.4245342Z |--------|---------|--------|
+2026-12-27T20:15:33.4245562Z | api.github.com | 3 | 0 |
+2026-12-27T20:15:33.4245778Z | api.githubcopilot.com | 2 | 0 |
+2026-12-27T20:15:33.4245933Z 
+2026-12-27T20:15:33.4246284Z ⚠️ AWF startup diagnostics were captured before Squid emitted access.log:
+2026-12-27T20:15:33.4247071Z - 2026-12-27T20:15:28.596Z startup: Model routing failed (provider_auth_failed): Authentication failed for the selected provider: HTTP 401 — token expired or invalid
+2026-12-27T20:15:33.4247671Z 
+2026-12-27T20:15:33.4247746Z <details>
+2026-12-27T20:15:33.4247939Z <summary>Policy Rules</summary>
+2026-12-27T20:15:33.4248401Z 
+2026-12-27T20:15:33.4248497Z | Rule | Action | Hits | Description |
+2026-12-27T20:15:33.4248858Z |------|--------|------|-------------|
+2026-12-27T20:15:33.4249485Z | allow-topology-peer-awmg-mcpg | ✅ allow | 0 | Allow trusted topology peer "awmg-mcpg" on any port (network-isolation mode, before Safe_ports deny) |
+2026-12-27T20:15:33.4250452Z | deny-unsafe-ports | 🚫 deny | 0 | Deny requests to ports not in Safe_ports ACL (only 80, 443, and user-specified ports allowed) |
+2026-12-27T20:15:33.4251230Z | deny-connect-unsafe-ports | 🚫 deny | 0 | Deny CONNECT (HTTPS) to ports not in Safe_ports ACL |
+2026-12-27T20:15:33.4251894Z | allow-api-proxy-ip | ✅ allow | 0 | Allow connections to the AWF api-proxy sidecar IP before raw-IP deny rules |
+2026-12-27T20:15:33.4252831Z | allow-from-api-proxy | ✅ allow | 0 | Allow unrestricted outbound from api-proxy sidecar (trusted AWF component, not subject to agent domain ACL) |
+2026-12-27T20:15:33.4253588Z | deny-raw-ipv4 | 🚫 deny | 0 | Deny requests to raw IPv4 addresses (bypasses domain filtering) |
+2026-12-27T20:15:33.4254356Z | deny-raw-ipv6 | 🚫 deny | 0 | Deny requests to raw IPv6 addresses (bypasses domain filtering) |
+2026-12-27T20:15:33.4254896Z | allow-both-plain | ✅ allow | 0 | Allow HTTP and HTTPS traffic to these domains |
+2026-12-27T20:15:33.4255398Z | deny-default | 🚫 deny | 0 | Deny all traffic not matching any allow rule (default deny) |
+2026-12-27T20:15:33.4256057Z | unknown | 🚫 deny | 5 | Unattributed traffic (port/method-based rules not replayable from logs) |
+2026-12-27T20:15:33.4256359Z 
+2026-12-27T20:15:33.4256431Z </details>
+2026-12-27T20:15:33.4256532Z 
+2026-12-27T20:15:33.4256602Z </details>
+2026-12-27T20:15:33.4256695Z 

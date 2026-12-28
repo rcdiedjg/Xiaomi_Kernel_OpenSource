@@ -1,0 +1,5 @@
+{
+  "timestamp": "2026-12-27T20:47:01.574Z",
+  "phase": "startup",
+  "message": "Model routing failed (no_route): No available model and effort is supported for the selected provider"
+}

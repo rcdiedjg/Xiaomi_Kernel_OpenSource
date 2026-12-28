@@ -1,0 +1,77 @@
+﻿2026-12-27T20:47:06.3911891Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:47:06.3912298Z with:
+2026-12-27T20:47:06.3913319Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'collect_ndjson_output.cjs'));
+await main();
+
+2026-12-27T20:47:06.3916855Z   github-token: ***
+2026-12-27T20:47:06.3917106Z   debug: false
+2026-12-27T20:47:06.3917359Z   user-agent: actions/github-script
+2026-12-27T20:47:06.3917645Z   result-encoding: json
+2026-12-27T20:47:06.3917899Z   retries: 0
+2026-12-27T20:47:06.3918160Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:47:06.3918478Z env:
+2026-12-27T20:47:06.3918703Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:47:06.3919013Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:47:06.3919278Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:47:06.3919599Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:47:06.3920305Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:47:06.3921000Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:47:06.3921280Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:47:06.3921539Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:47:06.3921834Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:47:06.3922145Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:47:06.3922419Z   DEFAULT_BRANCH: selene-r-oss
+2026-12-27T20:47:06.3922681Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-27T20:47:06.3922941Z   GH_AW_ASSETS_BRANCH: 
+2026-12-27T20:47:06.3923179Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-27T20:47:06.3923491Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-27T20:47:06.3923986Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:47:06.3924293Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:47:06.3924584Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:47:06.3924893Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:47:06.3925174Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-27T20:47:06.3925624Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-27T20:47:06.3925903Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-27T20:47:06.3926179Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-27T20:47:06.3926445Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-27T20:47:06.3926720Z   GH_AW_PR_HEAD_REPO: 
+2026-12-27T20:47:06.3926969Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:47:06.3927238Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-27T20:47:06.3927508Z   GH_AW_WORKFLOW_ID_SANITIZED: repostatus
+2026-12-27T20:47:06.3927924Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-27T20:47:06.3928372Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:47:06.3928750Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 4a8bf4087647d20d
+2026-12-27T20:47:06.3929086Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404345071
+2026-12-27T20:47:06.3929442Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-DFhsYx
+2026-12-27T20:47:06.3929776Z   GH_AW_RUNTIME_TMP_ID: 2049:8796658:1001
+2026-12-27T20:47:06.3930088Z   TMPDIR: /tmp/gh-aw-runtime-DFhsYx
+2026-12-27T20:47:06.3930560Z   GH_AW_COPILOT_SDK_MCP_CONFIG_SHA256: 47cccf96bed07c47b3620d765e0841570a1d1b32a0f0e9845a1626fbaba42629
+2026-12-27T20:47:06.3931223Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:47:06.3931751Z   GH_AW_SAFE_OUTPUTS: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-27T20:47:06.3935712Z   GH_AW_ALLOWED_DOMAINS: archive.ubuntu.com,azure.archive.ubuntu.com,crl.geotrust.com,crl.globalsign.com,crl.identrust.com,crl.sectigo.com,crl.thawte.com,crl.usertrust.com,crl.verisign.com,crl3.digicert.com,crl4.digicert.com,crls.ssl.com,json-schema.org,json.schemastore.org,keyserver.ubuntu.com,ocsp.digicert.com,ocsp.geotrust.com,ocsp.globalsign.com,ocsp.identrust.com,ocsp.sectigo.com,ocsp.ssl.com,ocsp.thawte.com,ocsp.usertrust.com,ocsp.verisign.com,s.symcb.com,s.symcd.com,security.ubuntu.com,ts-crl.ws.symantec.com,ts-ocsp.ws.symantec.com
+2026-12-27T20:47:06.3939739Z   GH_AW_ALLOWED_GITHUB_REFS: 
+2026-12-27T20:47:06.3940057Z   GITHUB_SERVER_URL: https://github.com
+2026-12-27T20:47:06.3940384Z   GITHUB_API_URL: https://api.github.com
+2026-12-27T20:47:06.3940703Z ##[endgroup]
+2026-12-27T20:47:06.5335083Z Loaded validation config from /home/runner/work/_temp/gh-aw/safeoutputs/validation.json
+2026-12-27T20:47:06.5336656Z [INGESTION] Reading config from: /home/runner/work/_temp/gh-aw/safeoutputs/config.json
+2026-12-27T20:47:06.5338835Z [INGESTION] Raw config content: {"create_issue":{"close_older_issues":true,"labels":["report","daily-status"],"max":1,"max_issue_artifact_size":1048576,"max_issue_artifacts":10,"title_prefix":"[repo-status] "},"create_report_incomplete_issue":{},"mentions":{"enabled":false},"noop":{"max":2,"report-as-issue":"false"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-27T20:47:06.5340757Z [INGESTION] Parsed config keys: ["create_issue","create_report_incomplete_issue","mentions","noop","report_incomplete","report_missing_data","report_missing_tool"]
+2026-12-27T20:47:06.5341619Z [INGESTION] Output file path: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-27T20:47:06.5342213Z Output file does not exist: /home/runner/work/_temp/gh-aw/safeoutputs/outputs.jsonl
+2026-12-27T20:47:06.5342654Z Output file is empty
+2026-12-27T20:47:06.5343114Z Raw output content length: 0
+2026-12-27T20:47:06.5343668Z [INGESTION] First 500 chars of output: 
+2026-12-27T20:47:06.5344329Z [INGESTION] Normalizing config keys (dash -> underscore)
+2026-12-27T20:47:06.5345197Z [INGESTION] Expected output types after normalization: ["create_issue","create_report_incomplete_issue","mentions","noop","report_incomplete","report_missing_data","report_missing_tool"]
+2026-12-27T20:47:06.5347263Z [INGESTION] Expected output types full config: {"create_issue":{"close_older_issues":true,"labels":["report","daily-status"],"max":1,"max_issue_artifact_size":1048576,"max_issue_artifacts":10,"title_prefix":"[repo-status] "},"create_report_incomplete_issue":{},"mentions":{"enabled":false},"noop":{"max":2,"report-as-issue":"false"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-27T20:47:06.5348906Z Successfully parsed 0 valid output items
+2026-12-27T20:47:06.5854225Z GitHub reference filtering: all references will be escaped (GH_AW_ALLOWED_GITHUB_REFS is empty)
+2026-12-27T20:47:06.5917943Z GitHub reference filtering: all references will be escaped (GH_AW_ALLOWED_GITHUB_REFS is empty)
+2026-12-27T20:47:06.5932837Z Stored validated output to: /tmp/gh-aw/agent_output.json
+2026-12-27T20:47:06.5940238Z output_types: report_incomplete
+2026-12-27T20:47:06.5943066Z No patch or bundle files found in: /tmp/gh-aw

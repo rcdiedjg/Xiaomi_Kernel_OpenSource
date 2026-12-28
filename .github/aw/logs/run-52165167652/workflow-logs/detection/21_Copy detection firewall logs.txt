@@ -1,0 +1,28 @@
+﻿2026-12-27T20:16:59.5856628Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/logs /tmp/gh-aw/threat-detection/sandbox/firewall/logs
+2026-12-27T20:16:59.5857483Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/logs /tmp/gh-aw/threat-detection/sandbox/firewall/logs[0m
+2026-12-27T20:16:59.5858262Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/audit /tmp/gh-aw/threat-detection/sandbox/firewall/audit[0m
+2026-12-27T20:16:59.5893542Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:16:59.5893793Z env:
+2026-12-27T20:16:59.5893989Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:16:59.5894238Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:16:59.5894467Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:16:59.5894705Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:16:59.5895341Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:16:59.5896005Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:16:59.5896423Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:16:59.5896642Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:16:59.5896895Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:16:59.5897151Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:16:59.5897388Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:16:59.5897692Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-27T20:16:59.5898063Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:16:59.5898365Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 0db5cfb15a87702d
+2026-12-27T20:16:59.5898634Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402557541
+2026-12-27T20:16:59.5898909Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-6myv2L
+2026-12-27T20:16:59.5899169Z   GH_AW_RUNTIME_TMP_ID: 66305:8563193:1001
+2026-12-27T20:16:59.5899425Z   TMPDIR: /tmp/gh-aw-runtime-6myv2L
+2026-12-27T20:16:59.5899970Z   GH_AW_DYNAMIC_SECRET_VALUE_DETECTION_SDK: ***
+2026-12-27T20:16:59.5900368Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:16:59.5900717Z ##[endgroup]
+2026-12-27T20:16:59.7317438Z safe_copy tree /tmp/gh-aw/sandbox/firewall/logs -> /tmp/gh-aw/threat-detection/sandbox/firewall/logs: copied 10 file(s); skipped 0 symlink(s), 0 special file(s), 0 existing, 0 excluded; refused 0
+2026-12-27T20:16:59.8058589Z safe_copy tree /tmp/gh-aw/sandbox/firewall/audit -> /tmp/gh-aw/threat-detection/sandbox/firewall/audit: copied 6 file(s); skipped 0 symlink(s), 0 special file(s), 0 existing, 0 excluded; refused 0

@@ -1,0 +1,56 @@
+﻿2026-12-27T20:15:01.6532664Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:15:01.6533036Z with:
+2026-12-27T20:15:01.6534206Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'create_files.cjs'));
+await main();
+
+2026-12-27T20:15:01.6537439Z   github-token: ***
+2026-12-27T20:15:01.6537664Z   debug: false
+2026-12-27T20:15:01.6537870Z   user-agent: actions/github-script
+2026-12-27T20:15:01.6538119Z   result-encoding: json
+2026-12-27T20:15:01.6538328Z   retries: 0
+2026-12-27T20:15:01.6538538Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:15:01.6538795Z env:
+2026-12-27T20:15:01.6538989Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:15:01.6539231Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:15:01.6539456Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:15:01.6539711Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:15:01.6540394Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:15:01.6541085Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:15:01.6541345Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:15:01.6541566Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:15:01.6541825Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:15:01.6542103Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:15:01.6542333Z   DEFAULT_BRANCH: selene-r-oss
+2026-12-27T20:15:01.6542575Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-27T20:15:01.6542798Z   GH_AW_ASSETS_BRANCH: 
+2026-12-27T20:15:01.6542998Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-27T20:15:01.6543261Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-27T20:15:01.6543549Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:15:01.6543946Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:15:01.6544182Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:15:01.6544430Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:15:01.6544626Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-27T20:15:01.6544765Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-27T20:15:01.6544910Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-27T20:15:01.6545046Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-27T20:15:01.6545182Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-27T20:15:01.6545320Z   GH_AW_PR_HEAD_REPO: 
+2026-12-27T20:15:01.6545450Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:15:01.6545753Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-27T20:15:01.6545894Z   GH_AW_WORKFLOW_ID_SANITIZED: repostatus
+2026-12-27T20:15:01.6546119Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-27T20:15:01.6546371Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:15:01.6546576Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 8d4e03a138f667ba
+2026-12-27T20:15:01.6546757Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402465282
+2026-12-27T20:15:01.6546940Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-NGGj2G
+2026-12-27T20:15:01.6547118Z   GH_AW_RUNTIME_TMP_ID: 66305:8796658:1001
+2026-12-27T20:15:01.6547282Z   TMPDIR: /tmp/gh-aw-runtime-NGGj2G
+2026-12-27T20:15:01.6547452Z   GH_AW_FILE_ROOT: /home/runner/work/_temp/gh-aw
+2026-12-27T20:15:01.6547728Z   GH_AW_FILE_CONFIG: {"files":[{"path":"safeoutputs/config.json","content_env":"GH_AW_SAFE_OUTPUTS_CONFIG"}]}
+2026-12-27T20:15:01.6548553Z   GH_AW_SAFE_OUTPUTS_CONFIG: {"create_issue":{"close_older_issues":true,"labels":["report","daily-status"],"max":1,"max_issue_artifact_size":1048576,"max_issue_artifacts":10,"title_prefix":"[repo-status] "},"create_report_incomplete_issue":{},"mentions":{"enabled":false},"noop":{"max":2,"report-as-issue":"false"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-27T20:15:01.6549257Z ##[endgroup]
+2026-12-27T20:15:01.7217888Z Created 1 generated file(s) under /home/runner/work/_temp/gh-aw

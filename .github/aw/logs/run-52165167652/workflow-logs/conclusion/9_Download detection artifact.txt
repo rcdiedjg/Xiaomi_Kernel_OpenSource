@@ -1,0 +1,33 @@
+﻿2026-12-27T20:17:39.6994737Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-27T20:17:39.6996287Z with:
+2026-12-27T20:17:39.6996739Z   name: detection
+2026-12-27T20:17:39.6997228Z   path: /tmp/gh-aw/threat-detection/
+2026-12-27T20:17:39.6997813Z   merge-multiple: false
+2026-12-27T20:17:39.6998362Z   repository: rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:17:39.6998970Z   run-id: 52165167652
+2026-12-27T20:17:39.6999451Z   skip-decompress: false
+2026-12-27T20:17:39.6999960Z   digest-mismatch: error
+2026-12-27T20:17:39.7000440Z env:
+2026-12-27T20:17:39.7000881Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:17:39.7001421Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:17:39.7001960Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:17:39.7002482Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:17:39.7004164Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:17:39.7005645Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:17:39.7006188Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:17:39.7006703Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:17:39.7007277Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:17:39.7007892Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:17:39.7008976Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T20:17:39.7011617Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T20:17:39.7017766Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T20:17:39.7020511Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:17:39.7021286Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:17:39.7022225Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:17:39.7022965Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 08c1c2cb97aa3e98
+2026-12-27T20:17:39.7023851Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402657091
+2026-12-27T20:17:39.7024465Z ##[endgroup]
+2026-12-27T20:17:39.8997104Z Downloading single artifact
+2026-12-27T20:17:40.1665620Z ##[error]Unable to download artifact(s): Artifact not found for name: detection
+        Please ensure that your artifact is not expired and the artifact was uploaded using a compatible version of toolkit/upload-artifact.
+        For more information, visit the GitHub Artifacts FAQ: https://github.com/actions/toolkit/blob/main/packages/artifact/docs/faq.md

@@ -1,0 +1,85 @@
+﻿2026-12-27T20:15:33.8993613Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-27T20:15:33.8994157Z with:
+2026-12-27T20:15:33.8994357Z   name: agent-output-fallback
+2026-12-27T20:15:33.8997782Z   path: /tmp/gh-aw/agent_output.json
+/tmp/gh-aw/safeoutputs.jsonl
+/tmp/gh-aw/agent_execution.json
+/tmp/gh-aw/agent_execution_exit_code.txt
+/tmp/gh-aw/agent-errors.jsonl
+/tmp/gh-aw/agent_usage.jsonl
+/tmp/gh-aw/agent_usage.json
+/tmp/gh-aw/agent/harness_retry.json
+/tmp/gh-aw/agent/model-endpoint-mismatch.json
+/tmp/gh-aw/agent/routing-refusal.json
+/tmp/gh-aw/agent/upstream-errors-fallback.jsonl
+/tmp/gh-aw/sandbox/firewall-audit-logs/api-proxy-logs/token-usage.jsonl
+/tmp/gh-aw/sandbox/firewall-audit-logs/api-proxy-logs/model-routing.jsonl
+/tmp/gh-aw/sandbox/firewall-audit-logs/api-proxy-logs/adaptive-selection.jsonl
+/tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+/tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/model-routing.jsonl
+/tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/adaptive-selection.jsonl
+/tmp/gh-aw/sandbox/firewall/audit/api-proxy-logs/token-usage.jsonl
+/tmp/gh-aw/sandbox/firewall/audit/api-proxy-logs/model-routing.jsonl
+/tmp/gh-aw/sandbox/firewall/audit/api-proxy-logs/adaptive-selection.jsonl
+/tmp/gh-aw/awf-resolved-config.json
+
+2026-12-27T20:15:33.9001481Z   if-no-files-found: ignore
+2026-12-27T20:15:33.9001707Z   retention-days: 0
+2026-12-27T20:15:33.9001919Z   compression-level: 6
+2026-12-27T20:15:33.9002126Z   overwrite: false
+2026-12-27T20:15:33.9002341Z   include-hidden-files: false
+2026-12-27T20:15:33.9002567Z   archive: true
+2026-12-27T20:15:33.9002761Z env:
+2026-12-27T20:15:33.9002949Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:15:33.9003193Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:15:33.9003425Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:15:33.9003662Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:15:33.9004461Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:15:33.9005174Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:15:33.9005405Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:15:33.9005635Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:15:33.9005887Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:15:33.9006170Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:15:33.9006409Z   DEFAULT_BRANCH: selene-r-oss
+2026-12-27T20:15:33.9006646Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-27T20:15:33.9007017Z   GH_AW_ASSETS_BRANCH: 
+2026-12-27T20:15:33.9007236Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-27T20:15:33.9007499Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-27T20:15:33.9007801Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:15:33.9008042Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:15:33.9008348Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:15:33.9008588Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:15:33.9008825Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-27T20:15:33.9009054Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-27T20:15:33.9009291Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-27T20:15:33.9009509Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-27T20:15:33.9009733Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-27T20:15:33.9009945Z   GH_AW_PR_HEAD_REPO: 
+2026-12-27T20:15:33.9010155Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:15:33.9010370Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-27T20:15:33.9010603Z   GH_AW_WORKFLOW_ID_SANITIZED: repostatus
+2026-12-27T20:15:33.9010960Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-27T20:15:33.9011388Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:15:33.9011714Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 8d4e03a138f667ba
+2026-12-27T20:15:33.9012008Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402465282
+2026-12-27T20:15:33.9012302Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-NGGj2G
+2026-12-27T20:15:33.9012599Z   GH_AW_RUNTIME_TMP_ID: 66305:8796658:1001
+2026-12-27T20:15:33.9012860Z   TMPDIR: /tmp/gh-aw-runtime-NGGj2G
+2026-12-27T20:15:33.9013293Z   GH_AW_COPILOT_SDK_MCP_CONFIG_SHA256: 9808353f35b1333055a43fbab94bee33ad19f858394d5bff743356bd712720d5
+2026-12-27T20:15:33.9014092Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:15:33.9014508Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-27T20:15:33.9014778Z ##[endgroup]
+2026-12-27T20:15:33.9978337Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-27T20:15:33.9981609Z The least common ancestor is /tmp/gh-aw. This will be the root directory of the artifact
+2026-12-27T20:15:33.9982094Z With the provided path, there will be 7 files uploaded
+2026-12-27T20:15:33.9983913Z Artifact name is valid!
+2026-12-27T20:15:33.9984703Z Root directory input is valid!
+2026-12-27T20:15:34.3379689Z Uploading artifact: agent-output-fallback.zip
+2026-12-27T20:15:34.3401709Z Beginning upload of artifact content to blob storage
+2026-12-27T20:15:34.5641385Z Uploaded bytes 2243
+2026-12-27T20:15:34.6194244Z Finished uploading artifact content to blob storage!
+2026-12-27T20:15:34.6194711Z SHA256 digest of uploaded artifact is b59f271b98b257f0ae5b5e0b14f03d3c2252ae004199323bd479a2001d5ae736
+2026-12-27T20:15:34.6195208Z Finalizing artifact upload
+2026-12-27T20:15:35.1276866Z Artifact agent-output-fallback successfully finalized. Artifact ID 17998356197
+2026-12-27T20:15:35.1277481Z Artifact agent-output-fallback has been successfully uploaded! Final size is 2243 bytes. Artifact ID is 17998356197
+2026-12-27T20:15:35.1279285Z Artifact download URL: https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource/actions/runs/52165167652/artifacts/17998356197

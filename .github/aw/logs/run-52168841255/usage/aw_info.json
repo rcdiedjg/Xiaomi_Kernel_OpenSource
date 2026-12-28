@@ -1,0 +1,72 @@
+{
+  "engine_id": "copilot",
+  "engine_name": "GitHub Copilot CLI",
+  "model": "auto",
+  "version": "1.0.115",
+  "agent_version": "1.0.115",
+  "workflow_name": "Repo Status",
+  "workflow_id": "rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss",
+  "agent_metadata": {},
+  "workflow_call_id": "52168841255-1:rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss",
+  "caller_workflow_ref": "rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss",
+  "experimental": false,
+  "supports_tools_allowlist": true,
+  "cache_memory": false,
+  "run_id": 52168841255,
+  "run_number": 4,
+  "run_attempt": "1",
+  "repository": "rcdiedjg/Xiaomi_Kernel_OpenSource",
+  "ref": "refs/heads/selene-r-oss",
+  "sha": "d449dfeb816ef2e1f17a7e90038207d119d84d48",
+  "actor": "rcdiedjg",
+  "event_name": "workflow_dispatch",
+  "target_repo": "",
+  "staged": false,
+  "dry_run": false,
+  "allowed_domains": [
+    "defaults"
+  ],
+  "firewall_enabled": true,
+  "awf_version": "v0.29.23",
+  "awmg_version": "",
+  "agent_runtime": "",
+  "steps": {
+    "firewall": "squid"
+  },
+  "created_at": "2026-12-27T20:44:46.606Z",
+  "frontmatter_source": "githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e",
+  "body_modified": false,
+  "cli_version": "v1.4.8",
+  "engine_harness": "copilot-cli",
+  "workflow_ref": "rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss",
+  "workflow_sha": "d449dfeb816ef2e1f17a7e90038207d119d84d48",
+  "execution_environment": {
+    "os": "Linux",
+    "architecture": "X64"
+  },
+  "server_url": "https://github.com",
+  "model_config": {
+    "routing": {
+      "enabled": true,
+      "goal": "cost",
+      "mode": "auto"
+    },
+    "models": {
+      "allowed": [],
+      "blocked": []
+    },
+    "max_ai_credits_source": "default",
+    "max_ai_credits": 1000
+  },
+  "github_event": {
+    "name": "workflow_dispatch",
+    "sender": "rcdiedjg"
+  },
+  "requested_model": "auto",
+  "model_routing": {
+    "status": "failed",
+    "source": "awf-routing",
+    "failure_code": "no_route",
+    "detail": "No available model and effort is supported for the selected provider"
+  }
+}

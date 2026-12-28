@@ -1,0 +1,45 @@
+﻿2026-12-27T20:17:42.5985048Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:17:42.5986318Z with:
+2026-12-27T20:17:42.5989987Z   github-token: ***
+2026-12-27T20:17:42.5992132Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'missing_tool.cjs'));
+await main();
+
+2026-12-27T20:17:42.5995058Z   debug: false
+2026-12-27T20:17:42.5995567Z   user-agent: actions/github-script
+2026-12-27T20:17:42.5996143Z   result-encoding: json
+2026-12-27T20:17:42.5996640Z   retries: 0
+2026-12-27T20:17:42.5997140Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:17:42.5997760Z env:
+2026-12-27T20:17:42.5998213Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:17:42.5998771Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:17:42.5999316Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:17:42.5999898Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:17:42.6001329Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:17:42.6003201Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:17:42.6004028Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:17:42.6004574Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:17:42.6005170Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:17:42.6005823Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:17:42.6006921Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T20:17:42.6008611Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T20:17:42.6010120Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T20:17:42.6011103Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:17:42.6011854Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:17:42.6012762Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:17:42.6013493Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 08c1c2cb97aa3e98
+2026-12-27T20:17:42.6014382Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402657091
+2026-12-27T20:17:42.6015046Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-27T20:17:42.6015713Z   GH_AW_MISSING_TOOL_CREATE_ISSUE: true
+2026-12-27T20:17:42.6016320Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:17:42.6017281Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:17:42.6018841Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:17:42.6020018Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:17:42.6020543Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:17:42.6021057Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:17:42.6021614Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:17:42.6022378Z ##[endgroup]
+2026-12-27T20:17:42.7287433Z Max count: unlimited

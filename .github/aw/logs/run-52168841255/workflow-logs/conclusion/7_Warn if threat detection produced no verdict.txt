@@ -1,0 +1,24 @@
+﻿2026-12-27T20:49:13.2060404Z ##[group]Run echo "::warning::Threat detection produced no security verdict. Review the detection job logs before trusting the agent outputs."
+2026-12-27T20:49:13.2063154Z [36;1mecho "::warning::Threat detection produced no security verdict. Review the detection job logs before trusting the agent outputs."[0m
+2026-12-27T20:49:13.2073834Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:49:13.2074446Z env:
+2026-12-27T20:49:13.2075193Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:49:13.2075812Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:49:13.2076408Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:49:13.2077516Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:49:13.2079356Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:49:13.2081206Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:49:13.2082028Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:49:13.2082712Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:49:13.2084049Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:49:13.2084771Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:49:13.2085995Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T20:49:13.2088995Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T20:49:13.2090956Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T20:49:13.2092306Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:49:13.2093389Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:49:13.2094630Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:49:13.2095428Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 89888bfc7dfa4976
+2026-12-27T20:49:13.2096407Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404551136
+2026-12-27T20:49:13.2097450Z ##[endgroup]
+2026-12-27T20:49:13.2173603Z ##[warning]Threat detection produced no security verdict. Review the detection job logs before trusting the agent outputs.

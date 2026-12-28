@@ -1,0 +1,45 @@
+﻿2026-12-27T20:13:32.4877237Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-27T20:13:32.4878438Z with:
+2026-12-27T20:13:32.4878965Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-27T20:13:32.4879603Z   job-name: activation
+2026-12-27T20:13:32.4880092Z   safe-output-artifact-client: true
+2026-12-27T20:13:32.4880949Z env:
+2026-12-27T20:13:32.4881392Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:13:32.4881917Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:13:32.4882438Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:13:32.4882958Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:13:32.4884357Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:13:32.4886113Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:13:32.4886619Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:13:32.4887150Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:13:32.4887686Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:13:32.4888316Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:13:32.4888832Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T20:13:32.4889345Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:13:32.4889842Z   GH_AW_SETUP_WORKFLOW_NAME: Repo Status
+2026-12-27T20:13:32.4890882Z   GH_AW_CURRENT_WORKFLOW_REF: rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss
+2026-12-27T20:13:32.4891932Z   GH_AW_INFO_VERSION: 1.0.115
+2026-12-27T20:13:32.4892430Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-27T20:13:32.4892948Z   GH_AW_INFO_BODY_MODIFIED: false
+2026-12-27T20:13:32.4893455Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-12-27T20:13:32.4893943Z   GH_AW_SETUP_AW_CONTEXT: 
+2026-12-27T20:13:32.4894407Z ##[endgroup]
+2026-12-27T20:13:34.8650303Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-27T20:13:34.8867285Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-27T20:13:34.9323590Z curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+2026-12-27T20:13:35.1294000Z Node v24.24.0; OpenSSL 3.5.10
+2026-12-27T20:13:35.1352331Z Go: unavailable; binary build-toolchain inspection unavailable
+2026-12-27T20:13:35.1355028Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-27T20:13:35.1356693Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-27T20:13:35.1357715Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-27T20:13:35.1359237Z ##[endgroup]
+2026-12-27T20:13:35.5046516Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-27T20:13:35.7287442Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-27T20:13:35.8064224Z [info] [otlp] INPUT_TRACE_ID not set, a new trace ID will be generated
+2026-12-27T20:13:35.8072003Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-27T20:13:35.8109709Z [info] [otlp] resolved trace-id=15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:13:35.8117573Z [info] [otlp] trace-id=15cda562fbf7f8a2f36647c48acd3aa0 written to GITHUB_OUTPUT
+2026-12-27T20:13:35.8119955Z [info] [otlp] span-id=3154de795ea516d9 written to GITHUB_OUTPUT
+2026-12-27T20:13:35.8121900Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-27T20:13:35.8123727Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-27T20:13:35.8125991Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV

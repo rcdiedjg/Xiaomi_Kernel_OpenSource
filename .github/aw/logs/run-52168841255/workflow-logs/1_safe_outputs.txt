@@ -1,0 +1,540 @@
+﻿2026-12-27T20:48:44.0114971Z Current runner version: '2.338.2'
+2026-12-27T20:48:44.0140280Z ##[group]Runner Image Provisioner
+2026-12-27T20:48:44.0141137Z Hosted Compute Agent
+2026-12-27T20:48:44.0142172Z Version: 20261207.648
+2026-12-27T20:48:44.0142878Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-27T20:48:44.0143572Z Build Date: 2026-12-07T12:11:09Z
+2026-12-27T20:48:44.0144267Z Worker ID: {37fd9f65-b42b-49b4-a1ab-db31f968a376}
+2026-12-27T20:48:44.0144975Z Region: centralus
+2026-12-27T20:48:44.0145488Z Cloud: Azure
+2026-12-27T20:48:44.0146033Z ##[endgroup]
+2026-12-27T20:48:44.0147476Z ##[group]VM Image
+2026-12-27T20:48:44.0148049Z - OS: Linux (x64)
+2026-12-27T20:48:44.0148680Z - Source: Docker
+2026-12-27T20:48:44.0149227Z - Name: ubuntu:24.04
+2026-12-27T20:48:44.0149789Z - Version: 20261213.83.1
+2026-12-27T20:48:44.0150335Z ##[endgroup]
+2026-12-27T20:48:44.0151352Z ##[group]GITHUB_TOKEN Permissions
+2026-12-27T20:48:44.0153746Z Issues: write
+2026-12-27T20:48:44.0154334Z Metadata: read
+2026-12-27T20:48:44.0155102Z ##[endgroup]
+2026-12-27T20:48:44.0157273Z Secret source: Actions
+2026-12-27T20:48:44.0158164Z Cache mode: write
+2026-12-27T20:48:44.0158844Z Prepare workflow directory
+2026-12-27T20:48:44.0885375Z Prepare all required actions
+2026-12-27T20:48:44.0958581Z Getting action download info
+2026-12-27T20:48:44.6220207Z Download action repository 'github/gh-aw-actions@77d9990c6365a3aec005be071518ac236abafce5' (SHA:77d9990c6365a3aec005be071518ac236abafce5)
+2026-12-27T20:48:45.6983051Z Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-27T20:48:46.0346261Z Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+2026-12-27T20:48:46.3489588Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-27T20:48:46.7070281Z Complete job name: safe_outputs
+2026-12-27T20:48:46.7941161Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-27T20:48:46.7942970Z with:
+2026-12-27T20:48:46.7943583Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-27T20:48:46.7944360Z   job-name: safe_outputs
+2026-12-27T20:48:46.7944956Z   trace-id: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:48:46.7947096Z   parent-span-id: e357480678fdca2c
+2026-12-27T20:48:46.7947829Z   safe-output-artifact-client: false
+2026-12-27T20:48:46.7948850Z env:
+2026-12-27T20:48:46.7949337Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:48:46.7949991Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:48:46.7950576Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:48:46.7951163Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:48:46.7953059Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:48:46.7954657Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:48:46.7955256Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:48:46.7955790Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:48:46.7956446Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:48:46.7957099Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:48:46.7957666Z   GH_AW_AGENT_AIC: 
+2026-12-27T20:48:46.7958157Z   GH_AW_AIC: 
+2026-12-27T20:48:46.7958628Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-27T20:48:46.7959377Z   GH_AW_CALLER_WORKFLOW_ID: rcdiedjg/Xiaomi_Kernel_OpenSource/repo-status
+2026-12-27T20:48:46.7960202Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:48:46.7960820Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:48:46.7961429Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:48:46.7962402Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:48:46.7963064Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T20:48:46.7963628Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:48:46.7964158Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:48:46.7964747Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:48:46.7965613Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:48:46.7966252Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:48:46.7966851Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:48:46.7967545Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:48:46.7968169Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:48:46.7968748Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:48:46.7969307Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:48:46.7969870Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T20:48:46.7970448Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:48:46.7971073Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:48:46.7972535Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:48:46.7974180Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:48:46.7975414Z   GH_AW_SETUP_WORKFLOW_NAME: Repo Status
+2026-12-27T20:48:46.7976542Z   GH_AW_CURRENT_WORKFLOW_REF: rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss
+2026-12-27T20:48:46.7977717Z   GH_AW_INFO_VERSION: 1.0.115
+2026-12-27T20:48:46.7978280Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-27T20:48:46.7978874Z   GH_AW_INFO_BODY_MODIFIED: false
+2026-12-27T20:48:46.7979470Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-12-27T20:48:46.7980022Z   GH_AW_SETUP_AW_CONTEXT: 
+2026-12-27T20:48:46.7980587Z ##[endgroup]
+2026-12-27T20:48:49.6868730Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-27T20:48:50.6904667Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-27T20:48:50.6907201Z curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+2026-12-27T20:48:50.6908676Z Node v24.24.0; OpenSSL 3.5.10
+2026-12-27T20:48:50.6909692Z Go: unavailable; binary build-toolchain inspection unavailable
+2026-12-27T20:48:50.6911000Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-27T20:48:50.6912894Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-27T20:48:50.6913988Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-27T20:48:50.6915421Z ##[endgroup]
+2026-12-27T20:48:50.6916230Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-27T20:48:50.7423490Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-27T20:48:50.8338831Z [info] [otlp] INPUT_TRACE_ID=7b6dbbafbd490e26c5ff848146911f0e (will reuse activation trace)
+2026-12-27T20:48:50.8344469Z [info] [otlp] INPUT_PARENT_SPAN_ID=e357480678fdca2c (will parent setup span)
+2026-12-27T20:48:50.8350037Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-27T20:48:50.8387488Z [info] [otlp] resolved trace-id=7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:48:50.8394808Z [info] [otlp] trace-id=7b6dbbafbd490e26c5ff848146911f0e written to GITHUB_OUTPUT
+2026-12-27T20:48:50.8399342Z [info] [otlp] span-id=5bb78dfd720457e9 written to GITHUB_OUTPUT
+2026-12-27T20:48:50.8401924Z [info] [otlp] parent-span-id=e357480678fdca2c written to GITHUB_OUTPUT
+2026-12-27T20:48:50.8404127Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-27T20:48:50.8406180Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-27T20:48:50.8410018Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV
+2026-12-27T20:48:50.8841513Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/mask_otlp_headers.sh"
+2026-12-27T20:48:50.8842933Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/mask_otlp_headers.sh"[0m
+2026-12-27T20:48:50.8852353Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:48:50.8852888Z env:
+2026-12-27T20:48:50.8853309Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:48:50.8853838Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:48:50.8854580Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:48:50.8855095Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:48:50.8856520Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:48:50.8859251Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:48:50.8860012Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:48:50.8863098Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:48:50.8863677Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:48:50.8864334Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:48:50.8864827Z   GH_AW_AGENT_AIC: 
+2026-12-27T20:48:50.8865243Z   GH_AW_AIC: 
+2026-12-27T20:48:50.8865656Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-27T20:48:50.8866306Z   GH_AW_CALLER_WORKFLOW_ID: rcdiedjg/Xiaomi_Kernel_OpenSource/repo-status
+2026-12-27T20:48:50.8867054Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:48:50.8867597Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:48:50.8868129Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:48:50.8868897Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:48:50.8869456Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T20:48:50.8869969Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:48:50.8870441Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:48:50.8870912Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:48:50.8880018Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:48:50.8880701Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:48:50.8881244Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:48:50.8882055Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:48:50.8882593Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:48:50.8883110Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:48:50.8883586Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:48:50.8884076Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T20:48:50.8884585Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:48:50.8885102Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:48:50.8886047Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:48:50.8887614Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:48:50.8888976Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:48:50.8889857Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:48:50.8890554Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 5bb78dfd720457e9
+2026-12-27T20:48:50.8891180Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404530844
+2026-12-27T20:48:50.8891895Z ##[endgroup]
+2026-12-27T20:48:50.9138413Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-27T20:48:50.9139340Z with:
+2026-12-27T20:48:50.9139858Z   pattern: {agent,agent-output-fallback}
+2026-12-27T20:48:50.9140432Z   merge-multiple: true
+2026-12-27T20:48:50.9140886Z   path: /tmp/gh-aw/
+2026-12-27T20:48:50.9141400Z   repository: rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:48:50.9142298Z   run-id: 52168841255
+2026-12-27T20:48:50.9142757Z   skip-decompress: false
+2026-12-27T20:48:50.9143229Z   digest-mismatch: error
+2026-12-27T20:48:50.9143668Z env:
+2026-12-27T20:48:50.9144162Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:48:50.9144676Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:48:50.9145185Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:48:50.9145685Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:48:50.9147120Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:48:50.9148511Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:48:50.9149005Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:48:50.9149498Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:48:50.9150040Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:48:50.9150637Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:48:50.9151357Z   GH_AW_AGENT_AIC: 
+2026-12-27T20:48:50.9152017Z   GH_AW_AIC: 
+2026-12-27T20:48:50.9152446Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-27T20:48:50.9153104Z   GH_AW_CALLER_WORKFLOW_ID: rcdiedjg/Xiaomi_Kernel_OpenSource/repo-status
+2026-12-27T20:48:50.9153856Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:48:50.9154388Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:48:50.9154923Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:48:50.9155539Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:48:50.9156083Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T20:48:50.9156586Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:48:50.9157064Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:48:50.9157541Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:48:50.9158041Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:48:50.9158571Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:48:50.9159083Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:48:50.9159586Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:48:50.9160095Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:48:50.9160593Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:48:50.9161056Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:48:50.9161537Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T20:48:50.9162306Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:48:50.9162811Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:48:50.9163731Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:48:50.9165271Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:48:50.9166624Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:48:50.9167480Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:48:50.9168170Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 5bb78dfd720457e9
+2026-12-27T20:48:50.9168777Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404530844
+2026-12-27T20:48:50.9169314Z ##[endgroup]
+2026-12-27T20:48:51.3345215Z Found 4 artifact(s)
+2026-12-27T20:48:51.3352649Z Filtering artifacts by pattern '{agent,agent-output-fallback}'
+2026-12-27T20:48:51.3422082Z Preparing to download the following artifacts:
+2026-12-27T20:48:51.3425944Z - agent (ID: 17999641350, Size: 99527, Expected Digest: sha256:441d01bdbaa373aac81a1abeb55c8cc53ec90c6973baaf94568a9f7e2a0ef390)
+2026-12-27T20:48:51.3428717Z - agent-output-fallback (ID: 17998389769, Size: 2148, Expected Digest: sha256:56c3bba54d66ff7e1991c1985eef4cb4d3389652bd2b0aa287892f7981ed5bc7)
+2026-12-27T20:48:51.6686299Z Redirecting to blob download url: https://productionresultssa5.blob.core.windows.net/actions-results/0a7b276d-3581-4018-bfb4-1bae2d84b00f/workflow-job-run-076ffb9e-f96c-5fab-ad60-c4fff7658d00/artifacts/d4f0bc5a29de06b510f9aa428f1eedba926012b591fef7a518e776a7c9bd1824.zip
+2026-12-27T20:48:51.6690146Z Starting download of artifact to: /tmp/gh-aw
+2026-12-27T20:48:51.6737054Z Redirecting to blob download url: https://productionresultssa5.blob.core.windows.net/actions-results/0a7b276d-3581-4018-bfb4-1bae2d84b00f/workflow-job-run-076ffb9e-f96c-5fab-ad60-c4fff7658d00/artifacts/daa0da78a4f899948f184de1c2267d4cff63de5d280692a88333f56508605a86.zip
+2026-12-27T20:48:51.6742843Z Starting download of artifact to: /tmp/gh-aw
+2026-12-27T20:48:51.8196260Z (node:2538) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-27T20:48:51.8198166Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-27T20:48:51.8397716Z SHA256 digest of downloaded artifact is 56c3bba54d66ff7e1991c1985eef4cb4d3389652bd2b0aa287892f7981ed5bc7
+2026-12-27T20:48:51.8418715Z Artifact download completed successfully.
+2026-12-27T20:48:51.9426299Z SHA256 digest of downloaded artifact is 441d01bdbaa373aac81a1abeb55c8cc53ec90c6973baaf94568a9f7e2a0ef390
+2026-12-27T20:48:51.9433766Z Artifact download completed successfully.
+2026-12-27T20:48:51.9437143Z Total of 2 artifact(s) downloaded
+2026-12-27T20:48:51.9447426Z Download artifact has finished successfully
+2026-12-27T20:48:51.9599259Z ##[group]Run mkdir -p /tmp/gh-aw/
+2026-12-27T20:48:51.9599997Z [36;1mmkdir -p /tmp/gh-aw/[0m
+2026-12-27T20:48:51.9600612Z [36;1mfind "/tmp/gh-aw/" -type f -print[0m
+2026-12-27T20:48:51.9601306Z [36;1mif [ -f "/tmp/gh-aw/agent_output.json" ]; then[0m
+2026-12-27T20:48:51.9602550Z [36;1m  echo "GH_AW_AGENT_OUTPUT=/tmp/gh-aw/agent_output.json" >> "$GITHUB_OUTPUT"[0m
+2026-12-27T20:48:51.9603597Z [36;1mfi[0m
+2026-12-27T20:48:51.9611019Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:48:51.9611833Z env:
+2026-12-27T20:48:51.9612287Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:48:51.9612829Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:48:51.9613349Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:48:51.9613868Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:48:51.9615290Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:48:51.9616762Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:48:51.9617277Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:48:51.9617828Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:48:51.9618396Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:48:51.9619022Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:48:51.9619526Z   GH_AW_AGENT_AIC: 
+2026-12-27T20:48:51.9619951Z   GH_AW_AIC: 
+2026-12-27T20:48:51.9620367Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-27T20:48:51.9621043Z   GH_AW_CALLER_WORKFLOW_ID: rcdiedjg/Xiaomi_Kernel_OpenSource/repo-status
+2026-12-27T20:48:51.9622118Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:48:51.9622678Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:48:51.9623224Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:48:51.9623841Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:48:51.9624412Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T20:48:51.9624939Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:48:51.9625435Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:48:51.9625931Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:48:51.9626448Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:48:51.9627001Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:48:51.9627538Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:48:51.9628060Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:48:51.9628596Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:48:51.9629117Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:48:51.9629609Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:48:51.9630106Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T20:48:51.9630620Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:48:51.9631163Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:48:51.9632296Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:48:51.9633864Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:48:51.9635235Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:48:51.9637527Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:48:51.9638404Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 5bb78dfd720457e9
+2026-12-27T20:48:51.9639088Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404530844
+2026-12-27T20:48:51.9639671Z ##[endgroup]
+2026-12-27T20:48:51.9706296Z /tmp/gh-aw/pre-agent-audit.txt
+2026-12-27T20:48:51.9707146Z /tmp/gh-aw/github_rate_limits.jsonl
+2026-12-27T20:48:51.9749201Z /tmp/gh-aw/otel.jsonl
+2026-12-27T20:48:51.9749733Z /tmp/gh-aw/agent-errors.jsonl
+2026-12-27T20:48:51.9750284Z /tmp/gh-aw/awf-config.json
+2026-12-27T20:48:51.9750964Z /tmp/gh-aw/agent-stdio.log
+2026-12-27T20:48:51.9751492Z /tmp/gh-aw/agent/aw_info.json
+2026-12-27T20:48:51.9752539Z /tmp/gh-aw/agent/harness_retry.json
+2026-12-27T20:48:51.9753144Z /tmp/gh-aw/agent_execution_exit_code.txt
+2026-12-27T20:48:51.9753933Z /tmp/gh-aw/agent_execution.json
+2026-12-27T20:48:51.9754480Z /tmp/gh-aw/agent-session.jsonl
+2026-12-27T20:48:51.9755166Z /tmp/gh-aw/skill_inventory.json
+2026-12-27T20:48:51.9755799Z /tmp/gh-aw/sandbox/firewall/audit/image-manifest.json
+2026-12-27T20:48:51.9756534Z /tmp/gh-aw/sandbox/firewall/audit/policy-manifest.json
+2026-12-27T20:48:51.9757278Z /tmp/gh-aw/sandbox/firewall/audit/awf-resolved-config.json
+2026-12-27T20:48:51.9758021Z /tmp/gh-aw/sandbox/firewall/audit/sensitive-paths.json
+2026-12-27T20:48:51.9758698Z /tmp/gh-aw/sandbox/firewall/audit/squid.conf
+2026-12-27T20:48:51.9759417Z /tmp/gh-aw/sandbox/firewall/audit/docker-compose.redacted.yml
+2026-12-27T20:48:51.9760134Z /tmp/gh-aw/sandbox/firewall/logs/audit.jsonl
+2026-12-27T20:48:51.9760762Z /tmp/gh-aw/sandbox/firewall/logs/cache.log
+2026-12-27T20:48:51.9761426Z /tmp/gh-aw/sandbox/firewall/logs/router-logs/router.jsonl
+2026-12-27T20:48:51.9764360Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:48:51.9765192Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/models.json
+2026-12-27T20:48:51.9766047Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/harness-observation.json
+2026-12-27T20:48:51.9766943Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/model-routing.jsonl
+2026-12-27T20:48:51.9767761Z /tmp/gh-aw/sandbox/firewall/logs/awf-startup-error.json
+2026-12-27T20:48:51.9768439Z /tmp/gh-aw/sandbox/firewall/logs/access.log
+2026-12-27T20:48:51.9769025Z /tmp/gh-aw/otel-metrics.jsonl
+2026-12-27T20:48:51.9769555Z /tmp/gh-aw/runtime/aw_info.json
+2026-12-27T20:48:51.9770075Z /tmp/gh-aw/mcp-logs/github.log
+2026-12-27T20:48:51.9770650Z /tmp/gh-aw/mcp-logs/observed-url-domains.json
+2026-12-27T20:48:51.9771272Z /tmp/gh-aw/mcp-logs/rpc-messages.jsonl
+2026-12-27T20:48:51.9772141Z /tmp/gh-aw/mcp-logs/gateway.md
+2026-12-27T20:48:51.9772712Z /tmp/gh-aw/mcp-logs/runtime-container.json
+2026-12-27T20:48:51.9773321Z /tmp/gh-aw/mcp-logs/safeoutputs.log
+2026-12-27T20:48:51.9773897Z /tmp/gh-aw/mcp-logs/mcp-gateway.log
+2026-12-27T20:48:51.9774466Z /tmp/gh-aw/mcp-logs/configuration.jsonl
+2026-12-27T20:48:51.9775045Z /tmp/gh-aw/mcp-logs/tools.json
+2026-12-27T20:48:51.9775591Z /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-27T20:48:51.9776131Z /tmp/gh-aw/aw-prompts/system.txt
+2026-12-27T20:48:51.9776666Z /tmp/gh-aw/aw-prompts/user.txt
+2026-12-27T20:48:51.9777194Z /tmp/gh-aw/agent_output.json
+2026-12-27T20:48:51.9826441Z ##[group]Run # Derive GH_HOST from GITHUB_SERVER_URL so the gh CLI targets the correct
+2026-12-27T20:48:51.9827628Z [36;1m# Derive GH_HOST from GITHUB_SERVER_URL so the gh CLI targets the correct[0m
+2026-12-27T20:48:51.9828633Z [36;1m# GitHub instance (GHES/GHEC). On github.com this is a harmless no-op.[0m
+2026-12-27T20:48:51.9829467Z [36;1mGH_HOST="${GITHUB_SERVER_URL#https://}"[0m
+2026-12-27T20:48:51.9830107Z [36;1mGH_HOST="${GH_HOST#http://}"[0m
+2026-12-27T20:48:51.9830731Z [36;1mecho "GH_HOST=${GH_HOST}" >> "$GITHUB_ENV"[0m
+2026-12-27T20:48:51.9838260Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-27T20:48:51.9838957Z env:
+2026-12-27T20:48:51.9839403Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:48:51.9839952Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:48:51.9840802Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:48:51.9841359Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:48:51.9843110Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:48:51.9844545Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:48:51.9846385Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:48:51.9846917Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:48:51.9847501Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:48:51.9848133Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:48:51.9848638Z   GH_AW_AGENT_AIC: 
+2026-12-27T20:48:51.9849075Z   GH_AW_AIC: 
+2026-12-27T20:48:51.9849525Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-27T20:48:51.9850205Z   GH_AW_CALLER_WORKFLOW_ID: rcdiedjg/Xiaomi_Kernel_OpenSource/repo-status
+2026-12-27T20:48:51.9851183Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:48:51.9852035Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:48:51.9852606Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:48:51.9853236Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:48:51.9853813Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T20:48:51.9854340Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:48:51.9855104Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:48:51.9855614Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:48:51.9856137Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:48:51.9856695Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:48:51.9857231Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:48:51.9857766Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:48:51.9858303Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:48:51.9858830Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:48:51.9859351Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:48:51.9859854Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T20:48:51.9860385Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:48:51.9860931Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:48:51.9862095Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:48:51.9863687Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:48:51.9865060Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:48:51.9865942Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:48:51.9866658Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 5bb78dfd720457e9
+2026-12-27T20:48:51.9867292Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404530844
+2026-12-27T20:48:51.9867862Z ##[endgroup]
+2026-12-27T20:48:52.0004010Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:48:52.0004817Z with:
+2026-12-27T20:48:52.0008591Z   github-token: ***
+2026-12-27T20:48:52.0035024Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit, process.env.GH_AW_GITHUB_TOKEN_SOURCE);
+const { main } = require(path.join(actionsDir, 'process_safe_outputs.cjs'));
+await main();
+
+2026-12-27T20:48:52.0037487Z   debug: false
+2026-12-27T20:48:52.0037956Z   user-agent: actions/github-script
+2026-12-27T20:48:52.0038503Z   result-encoding: json
+2026-12-27T20:48:52.0038966Z   retries: 0
+2026-12-27T20:48:52.0039449Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:48:52.0040062Z env:
+2026-12-27T20:48:52.0040490Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:48:52.0041071Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:48:52.0041874Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:48:52.0042416Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:48:52.0043857Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:48:52.0045311Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:48:52.0045836Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:48:52.0046336Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:48:52.0046887Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:48:52.0049047Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:48:52.0049584Z   GH_AW_AGENT_AIC: 
+2026-12-27T20:48:52.0050034Z   GH_AW_AIC: 
+2026-12-27T20:48:52.0050584Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-27T20:48:52.0051266Z   GH_AW_CALLER_WORKFLOW_ID: rcdiedjg/Xiaomi_Kernel_OpenSource/repo-status
+2026-12-27T20:48:52.0052316Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:48:52.0052899Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:48:52.0053455Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:48:52.0054081Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:48:52.0054868Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T20:48:52.0055402Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:48:52.0055898Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:48:52.0056385Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:48:52.0056914Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:48:52.0057481Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:48:52.0058029Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:48:52.0058571Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:48:52.0059111Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:48:52.0059645Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:48:52.0060141Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:48:52.0060634Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T20:48:52.0061163Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:48:52.0061917Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:48:52.0062897Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:48:52.0064481Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:48:52.0065869Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:48:52.0066759Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:48:52.0067475Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 5bb78dfd720457e9
+2026-12-27T20:48:52.0068121Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404530844
+2026-12-27T20:48:52.0068697Z   GH_HOST: github.com
+2026-12-27T20:48:52.0069176Z   GH_AW_JOB_CHECK_RUN_ID: 161320632878
+2026-12-27T20:48:52.0069806Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-27T20:48:52.0070419Z   GH_AW_COMMENT_ID: 
+2026-12-27T20:48:52.0074552Z   GH_AW_MENTIONS_GITHUB_TOKEN: ***
+2026-12-27T20:48:52.0080174Z   GH_AW_ALLOWED_DOMAINS: archive.ubuntu.com,azure.archive.ubuntu.com,crl.geotrust.com,crl.globalsign.com,crl.identrust.com,crl.sectigo.com,crl.thawte.com,crl.usertrust.com,crl.verisign.com,crl3.digicert.com,crl4.digicert.com,crls.ssl.com,json-schema.org,json.schemastore.org,keyserver.ubuntu.com,ocsp.digicert.com,ocsp.geotrust.com,ocsp.globalsign.com,ocsp.identrust.com,ocsp.sectigo.com,ocsp.ssl.com,ocsp.thawte.com,ocsp.usertrust.com,ocsp.verisign.com,s.symcb.com,s.symcd.com,security.ubuntu.com,ts-crl.ws.symantec.com,ts-ocsp.ws.symantec.com
+2026-12-27T20:48:52.0085908Z   GITHUB_SERVER_URL: https://github.com
+2026-12-27T20:48:52.0086516Z   GITHUB_API_URL: https://api.github.com
+2026-12-27T20:48:52.0088959Z   GH_AW_SAFE_OUTPUTS_HANDLER_CONFIG: {"create_issue":{"close_older_issues":true,"labels":["report","daily-status"],"max":1,"max_issue_artifact_size":1048576,"max_issue_artifacts":10,"title_prefix":"[repo-status] "},"create_report_incomplete_issue":{},"mentions":{"enabled":false},"noop":{"max":2,"report-as-issue":"false"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-27T20:48:52.0091398Z   GH_AW_GITHUB_TOKEN_SOURCE: github_actions
+2026-12-27T20:48:52.0092136Z ##[endgroup]
+2026-12-27T20:48:52.2307856Z Safe Output Handler Manager starting...
+2026-12-27T20:48:52.2336469Z Loaded config from GH_AW_SAFE_OUTPUTS_HANDLER_CONFIG: {"create_issue":{"close_older_issues":true,"labels":["report","daily-status"],"max":1,"max_issue_artifact_size":1048576,"max_issue_artifacts":10,"title_prefix":"[repo-status] "},"create_report_incomplete_issue":{},"mentions":{"enabled":false},"noop":{"max":2,"report-as-issue":"false"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-27T20:48:52.2347542Z Agent output content length: 1124
+2026-12-27T20:48:52.2351292Z Found 1 message(s) in agent output
+2026-12-27T20:48:52.2363901Z Loading and initializing safe output handlers based on configuration...
+2026-12-27T20:48:52.2466839Z [MENTIONS] Mentions explicitly disabled - all mentions will be escaped
+2026-12-27T20:48:52.2482243Z Default target repo: rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:48:52.2483988Z Default labels: report, daily-status
+2026-12-27T20:48:52.2485529Z Title prefix: [repo-status] 
+2026-12-27T20:48:52.2487125Z Max count: 1
+2026-12-27T20:48:52.2488445Z Close older issues enabled: older issues with same workflow-id marker will be closed
+2026-12-27T20:48:52.2492046Z ✓ Loaded and initialized handler for: create_issue
+2026-12-27T20:48:52.2707507Z Max count: unlimited
+2026-12-27T20:48:52.2708280Z ✓ Loaded and initialized handler for: report_missing_tool
+2026-12-27T20:48:52.2709234Z Max count: unlimited
+2026-12-27T20:48:52.2709849Z ✓ Loaded and initialized handler for: report_missing_data
+2026-12-27T20:48:52.2753133Z Max count: 2
+2026-12-27T20:48:52.2753812Z ✓ Loaded and initialized handler for: noop
+2026-12-27T20:48:52.2754416Z Max count: unlimited
+2026-12-27T20:48:52.2755045Z ✓ Loaded and initialized handler for: report_incomplete
+2026-12-27T20:48:52.2778981Z Title prefix: [incomplete]
+2026-12-27T20:48:52.2780441Z Default labels: agentic-workflows
+2026-12-27T20:48:52.2782097Z Max count: 1
+2026-12-27T20:48:52.2785538Z ✓ Loaded and initialized handler for: create_report_incomplete_issue
+2026-12-27T20:48:52.2797344Z Loaded 6 handler(s)
+2026-12-27T20:48:52.5924396Z ℹ️ Rate-limit headroom: 4975/5000 requests remaining (99%) [safe_outputs_pre_check]
+2026-12-27T20:48:52.5947578Z Collected 0 missing tool(s), 0 missing data item(s), 0 noop message(s), and 1 incomplete signal(s)
+2026-12-27T20:48:52.5951500Z Processing 1 message(s) in order of appearance...
+2026-12-27T20:48:52.5978015Z Processing message 1/1: report_incomplete
+2026-12-27T20:48:52.6007535Z ##[warning]report_incomplete: task completion unconfirmed
+2026-12-27T20:48:52.6026197Z ✓ Message 1 (report_incomplete) completed successfully
+2026-12-27T20:48:52.6042258Z Stored 0 missing tool(s), 0 missing data item(s), 0 noop message(s), and 1 incomplete signal(s) for footer generation
+2026-12-27T20:48:52.6152753Z 📝 Safe output summaries written to step summary
+2026-12-27T20:48:52.6155747Z 
+2026-12-27T20:48:52.6156131Z === Processing Summary ===
+2026-12-27T20:48:52.6157301Z Total messages: 1
+2026-12-27T20:48:52.6158307Z Status: success
+2026-12-27T20:48:52.6159305Z Successful: 1
+2026-12-27T20:48:52.6160278Z Failed: 0
+2026-12-27T20:48:52.6161253Z Temporary IDs registered: 0
+2026-12-27T20:48:52.6162808Z Synthetic updates: 0
+2026-12-27T20:48:52.6166301Z Wrote temporary ID map to file for artifact upload
+2026-12-27T20:48:52.6192467Z Safe Output Handler Manager completed
+2026-12-27T20:48:52.6506095Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-27T20:48:52.6507013Z with:
+2026-12-27T20:48:52.6507450Z   name: safe-outputs-items
+2026-12-27T20:48:52.6508643Z   path: /tmp/gh-aw/safe-output-items.jsonl
+/tmp/gh-aw/safe-output-executions.jsonl
+/tmp/gh-aw/temporary-id-map.json
+/tmp/gh-aw/safe-output-errors.json
+
+2026-12-27T20:48:52.6509903Z   if-no-files-found: ignore
+2026-12-27T20:48:52.6510399Z   retention-days: 0
+2026-12-27T20:48:52.6510846Z   compression-level: 6
+2026-12-27T20:48:52.6511316Z   overwrite: false
+2026-12-27T20:48:52.6512992Z   include-hidden-files: false
+2026-12-27T20:48:52.6513527Z   archive: true
+2026-12-27T20:48:52.6514030Z env:
+2026-12-27T20:48:52.6514479Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:48:52.6515020Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:48:52.6515546Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:48:52.6516057Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:48:52.6517616Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:48:52.6519049Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:48:52.6519568Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:48:52.6520076Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:48:52.6520653Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:48:52.6521277Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:48:52.6522019Z   GH_AW_AGENT_AIC: 
+2026-12-27T20:48:52.6522456Z   GH_AW_AIC: 
+2026-12-27T20:48:52.6522890Z   GH_AW_AMBIENT_CONTEXT: 
+2026-12-27T20:48:52.6523555Z   GH_AW_CALLER_WORKFLOW_ID: rcdiedjg/Xiaomi_Kernel_OpenSource/repo-status
+2026-12-27T20:48:52.6524517Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:48:52.6525071Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:48:52.6525620Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:48:52.6526243Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:48:52.6526805Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T20:48:52.6527321Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:48:52.6527825Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:48:52.6528363Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:48:52.6528884Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:48:52.6529434Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-27T20:48:52.6529969Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-27T20:48:52.6530489Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-27T20:48:52.6531021Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-27T20:48:52.6531725Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:48:52.6532238Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:48:52.6532735Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T20:48:52.6533265Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:48:52.6533791Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:48:52.6534736Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:48:52.6536329Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:48:52.6537695Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:48:52.6538580Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:48:52.6542375Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 5bb78dfd720457e9
+2026-12-27T20:48:52.6543071Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404530844
+2026-12-27T20:48:52.6543653Z   GH_HOST: github.com
+2026-12-27T20:48:52.6544105Z ##[endgroup]
+2026-12-27T20:48:52.9283170Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-27T20:48:52.9305025Z The least common ancestor is /tmp/gh-aw. This will be the root directory of the artifact
+2026-12-27T20:48:52.9308102Z With the provided path, there will be 3 files uploaded
+2026-12-27T20:48:52.9319266Z Artifact name is valid!
+2026-12-27T20:48:52.9322323Z Root directory input is valid!
+2026-12-27T20:48:53.2304652Z Uploading artifact: safe-outputs-items.zip
+2026-12-27T20:48:53.2349642Z Beginning upload of artifact content to blob storage
+2026-12-27T20:48:53.4304569Z Uploaded bytes 556
+2026-12-27T20:48:53.4709634Z Finished uploading artifact content to blob storage!
+2026-12-27T20:48:53.4715672Z SHA256 digest of uploaded artifact is 70cc8cb02ee941aef5b48a68c4cf294e0bdb35606cfc79e8ea7bf4f694906878
+2026-12-27T20:48:53.4719586Z Finalizing artifact upload
+2026-12-27T20:48:53.8636840Z Artifact safe-outputs-items successfully finalized. Artifact ID 18000095859
+2026-12-27T20:48:53.8638152Z Artifact safe-outputs-items has been successfully uploaded! Final size is 556 bytes. Artifact ID is 18000095859
+2026-12-27T20:48:53.8639714Z Artifact download URL: https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource/actions/runs/52168841255/artifacts/18000095859
+2026-12-27T20:48:53.8815933Z Post job cleanup.
+2026-12-27T20:48:53.9894863Z [info] [otlp] sending conclusion span "gh-aw.safe_outputs.conclusion" to configured endpoints
+2026-12-27T20:48:54.0082423Z [info] [otlp] conclusion span export attempted
+2026-12-27T20:48:54.0086962Z Warning: leaving shared /tmp/gh-aw untouched; per-invocation ownership cannot be established.
+2026-12-27T20:48:54.0193209Z Evaluate and set job outputs
+2026-12-27T20:48:54.0203892Z Set output 'code_push_failure_count'
+2026-12-27T20:48:54.0206458Z Set output 'create_discussion_error_count'
+2026-12-27T20:48:54.0207694Z Set output 'process_safe_outputs_items_applied'
+2026-12-27T20:48:54.0208688Z Set output 'process_safe_outputs_items_cancelled'
+2026-12-27T20:48:54.0209664Z Set output 'process_safe_outputs_items_deferred'
+2026-12-27T20:48:54.0210608Z Set output 'process_safe_outputs_items_failed'
+2026-12-27T20:48:54.0212078Z Set output 'process_safe_outputs_items_skipped'
+2026-12-27T20:48:54.0212959Z Set output 'process_safe_outputs_items_succeeded'
+2026-12-27T20:48:54.0213867Z Set output 'process_safe_outputs_items_warnings'
+2026-12-27T20:48:54.0214724Z Set output 'process_safe_outputs_processed_count'
+2026-12-27T20:48:54.0215558Z Set output 'process_safe_outputs_status'
+2026-12-27T20:48:54.0216815Z Cleaning up orphan processes

@@ -1,0 +1,68 @@
+﻿2026-12-27T20:44:46.4084568Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:44:46.4085975Z with:
+2026-12-27T20:44:46.4089194Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_aw_info.cjs'));
+await main(core, context);
+
+2026-12-27T20:44:46.4098891Z   github-token: ***
+2026-12-27T20:44:46.4099441Z   debug: false
+2026-12-27T20:44:46.4099931Z   user-agent: actions/github-script
+2026-12-27T20:44:46.4100859Z   result-encoding: json
+2026-12-27T20:44:46.4101370Z   retries: 0
+2026-12-27T20:44:46.4101883Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:44:46.4102506Z env:
+2026-12-27T20:44:46.4102954Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:44:46.4103516Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:44:46.4104074Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:44:46.4104672Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:44:46.4106143Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:44:46.4107641Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:44:46.4108193Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:44:46.4108722Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:44:46.4109304Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:44:46.4109948Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:44:46.4123787Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T20:44:46.4124501Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:44:46.4125311Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:44:46.4126285Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:44:46.4127049Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e357480678fdca2c
+2026-12-27T20:44:46.4127750Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404286323
+2026-12-27T20:44:46.4128373Z   GH_AW_INFO_ENGINE_ID: copilot
+2026-12-27T20:44:46.4128962Z   GH_AW_INFO_ENGINE_NAME: GitHub Copilot CLI
+2026-12-27T20:44:46.4129572Z   GH_AW_INFO_MODEL: auto
+2026-12-27T20:44:46.4130158Z   GH_AW_INFO_VERSION: 1.0.115
+2026-12-27T20:44:46.4131115Z   GH_AW_INFO_AGENT_VERSION: 1.0.115
+2026-12-27T20:44:46.4131710Z   GH_AW_INFO_CLI_VERSION: v1.4.8
+2026-12-27T20:44:46.4132294Z   GH_AW_INFO_WORKFLOW_NAME: Repo Status
+2026-12-27T20:44:46.4133702Z   GH_AW_INFO_WORKFLOW_ID: rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss
+2026-12-27T20:44:46.4134978Z   GH_AW_INFO_WORKFLOW_SHA: d449dfeb816ef2e1f17a7e90038207d119d84d48
+2026-12-27T20:44:46.4135760Z   GH_AW_INFO_EXPERIMENTAL: false
+2026-12-27T20:44:46.4136356Z   GH_AW_INFO_SUPPORTS_TOOLS_ALLOWLIST: true
+2026-12-27T20:44:46.4136978Z   GH_AW_INFO_STAGED: false
+2026-12-27T20:44:46.4137517Z   GH_AW_INFO_ALLOWED_DOMAINS: ["defaults"]
+2026-12-27T20:44:46.4138132Z   GH_AW_INFO_FIREWALL_ENABLED: true
+2026-12-27T20:44:46.4138698Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-27T20:44:46.4139251Z   GH_AW_INFO_AWMG_VERSION: 
+2026-12-27T20:44:46.4139789Z   GH_AW_INFO_FIREWALL_TYPE: squid
+2026-12-27T20:44:46.4140609Z   GH_AW_INFO_AGENT_RUNTIME: 
+2026-12-27T20:44:46.4141210Z   GH_AW_INFO_ENGINE_HARNESS: copilot-cli
+2026-12-27T20:44:46.4142378Z   GH_AW_INFO_MODEL_CONFIG: {"routing":{"enabled":true,"goal":"cost","mode":"auto"},"models":{"allowed":[],"blocked":[]},"max_ai_credits_source":"default"}
+2026-12-27T20:44:46.4143552Z   GH_AW_INFO_MAX_AI_CREDITS: 1000
+2026-12-27T20:44:46.4144588Z   GH_AW_INFO_FRONTMATTER_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:44:46.4145677Z   GH_AW_INFO_BODY_MODIFIED: false
+2026-12-27T20:44:46.4146236Z   GH_AW_COMPILED_STRICT: true
+2026-12-27T20:44:46.4146758Z ##[endgroup]
+2026-12-27T20:44:46.5986966Z Starting context variable validation...
+2026-12-27T20:44:46.5995008Z ✓ github.event.repository.id is valid: 1513513357
+2026-12-27T20:44:46.5999199Z ✓ github.event.sender.id is valid: 106513651
+2026-12-27T20:44:46.6001528Z Validated 2 context variables
+2026-12-27T20:44:46.6003357Z ✅ All context variables validated successfully
+2026-12-27T20:44:46.6010243Z Lockdown mode not explicitly enabled, skipping validation
+2026-12-27T20:44:46.6012513Z Repository visibility: unknown
+2026-12-27T20:44:46.6014032Z Compiled with strict mode: true
+2026-12-27T20:44:46.6246078Z Generated model overrides at: /tmp/gh-aw/models.json
+2026-12-27T20:44:46.6255169Z Generated aw_info.json at: /tmp/gh-aw/aw_info.json
+2026-12-27T20:44:46.6292535Z Generated workflow overview in step summary

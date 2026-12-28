@@ -1,0 +1,23 @@
+﻿2026-12-27T20:17:39.6516507Z ##[group]Run if [ -f /tmp/gh-aw/runtime/aw_info.json ]; then cp /tmp/gh-aw/runtime/aw_info.json /tmp/gh-aw/aw_info.json; fi
+2026-12-27T20:17:39.6518031Z [36;1mif [ -f /tmp/gh-aw/runtime/aw_info.json ]; then cp /tmp/gh-aw/runtime/aw_info.json /tmp/gh-aw/aw_info.json; fi[0m
+2026-12-27T20:17:39.6524993Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:17:39.6525526Z env:
+2026-12-27T20:17:39.6525993Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:17:39.6526550Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:17:39.6527101Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:17:39.6527987Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:17:39.6529428Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:17:39.6530834Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:17:39.6531368Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:17:39.6531889Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:17:39.6532510Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:17:39.6533130Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:17:39.6534721Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T20:17:39.6536427Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T20:17:39.6538567Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T20:17:39.6539554Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:17:39.6540288Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:17:39.6542515Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:17:39.6543304Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 08c1c2cb97aa3e98
+2026-12-27T20:17:39.6544222Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402657091
+2026-12-27T20:17:39.6544832Z ##[endgroup]

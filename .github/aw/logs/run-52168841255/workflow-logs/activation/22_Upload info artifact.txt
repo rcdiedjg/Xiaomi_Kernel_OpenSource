@@ -1,0 +1,40 @@
+﻿2026-12-27T20:45:24.2734813Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-27T20:45:24.2735334Z with:
+2026-12-27T20:45:24.2735554Z   name: info
+2026-12-27T20:45:24.2735787Z   path: /tmp/gh-aw/aw_info.json
+2026-12-27T20:45:24.2736076Z   if-no-files-found: ignore
+2026-12-27T20:45:24.2736336Z   retention-days: 0
+2026-12-27T20:45:24.2736549Z   compression-level: 6
+2026-12-27T20:45:24.2736769Z   overwrite: false
+2026-12-27T20:45:24.2737184Z   include-hidden-files: false
+2026-12-27T20:45:24.2737426Z   archive: true
+2026-12-27T20:45:24.2737619Z env:
+2026-12-27T20:45:24.2737809Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:45:24.2738057Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:45:24.2738292Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:45:24.2738543Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:45:24.2739312Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:45:24.2740142Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:45:24.2740837Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:45:24.2741087Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:45:24.2741353Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:45:24.2741690Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:45:24.2741937Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T20:45:24.2742197Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:45:24.2742559Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:45:24.2743013Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:45:24.2743358Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e357480678fdca2c
+2026-12-27T20:45:24.2743656Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404286323
+2026-12-27T20:45:24.2743928Z ##[endgroup]
+2026-12-27T20:45:24.6224465Z With the provided path, there will be 1 file uploaded
+2026-12-27T20:45:24.6236051Z Artifact name is valid!
+2026-12-27T20:45:24.6241351Z Root directory input is valid!
+2026-12-27T20:45:24.8632168Z Uploading artifact: info.zip
+2026-12-27T20:45:24.8843925Z Beginning upload of artifact content to blob storage
+2026-12-27T20:45:25.0888261Z Uploaded bytes 914
+2026-12-27T20:45:25.1317287Z Finished uploading artifact content to blob storage!
+2026-12-27T20:45:25.1322728Z SHA256 digest of uploaded artifact is 6f9e003902d7a987decd0404fa621bda0d0ed3ac8d1141a24a8c2b097d95162e
+2026-12-27T20:45:25.1325895Z Finalizing artifact upload
+2026-12-27T20:45:25.5274326Z Artifact info successfully finalized. Artifact ID 17998854002
+2026-12-27T20:45:25.5277274Z Artifact info has been successfully uploaded! Final size is 914 bytes. Artifact ID is 17998854002
+2026-12-27T20:45:25.5284712Z Artifact download URL: https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource/actions/runs/52168841255/artifacts/17998854002

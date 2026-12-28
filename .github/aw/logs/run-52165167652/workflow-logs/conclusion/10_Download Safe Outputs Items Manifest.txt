@@ -1,0 +1,41 @@
+﻿2026-12-27T20:17:40.1830628Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-27T20:17:40.1831505Z with:
+2026-12-27T20:17:40.1831952Z   pattern: safe-outputs-items
+2026-12-27T20:17:40.1832488Z   merge-multiple: true
+2026-12-27T20:17:40.1832996Z   path: /tmp/gh-aw/
+2026-12-27T20:17:40.1833885Z   repository: rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:17:40.1834526Z   run-id: 52165167652
+2026-12-27T20:17:40.1836877Z   skip-decompress: false
+2026-12-27T20:17:40.1837507Z   digest-mismatch: error
+2026-12-27T20:17:40.1838001Z env:
+2026-12-27T20:17:40.1838446Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:17:40.1838995Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:17:40.1839526Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:17:40.1840063Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:17:40.1841466Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:17:40.1842908Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:17:40.1843448Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:17:40.1844246Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:17:40.1844836Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:17:40.1845665Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:17:40.1846756Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T20:17:40.1848408Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T20:17:40.1849880Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T20:17:40.1850841Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:17:40.1851559Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:17:40.1852441Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:17:40.1853164Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 08c1c2cb97aa3e98
+2026-12-27T20:17:40.1854014Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402657091
+2026-12-27T20:17:40.1854666Z ##[endgroup]
+2026-12-27T20:17:40.6356506Z Found 5 artifact(s)
+2026-12-27T20:17:40.6364326Z Filtering artifacts by pattern 'safe-outputs-items'
+2026-12-27T20:17:40.6389492Z Preparing to download the following artifacts:
+2026-12-27T20:17:40.6393435Z - safe-outputs-items (ID: 17998421405, Size: 556, Expected Digest: sha256:51c1b54312eb5a0ca73b78ee69b908a66ed92c9879cfd118c4fa10ca505efa3e)
+2026-12-27T20:17:41.0932176Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/28cfdb44-1287-448c-8607-04770f978fba/workflow-job-run-a5836f28-4ce8-53fe-bf54-abdadf63477a/artifacts/140086647422da92f7ddc36c3ae296f3ebb1dfa20d074a5f6305bad1022cc591.zip
+2026-12-27T20:17:41.0936023Z Starting download of artifact to: /tmp/gh-aw
+2026-12-27T20:17:41.3099667Z (node:2589) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-27T20:17:41.3101679Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-27T20:17:41.3190984Z SHA256 digest of downloaded artifact is 51c1b54312eb5a0ca73b78ee69b908a66ed92c9879cfd118c4fa10ca505efa3e
+2026-12-27T20:17:41.3195711Z Artifact download completed successfully.
+2026-12-27T20:17:41.3198884Z Total of 1 artifact(s) downloaded
+2026-12-27T20:17:41.3206791Z Download artifact has finished successfully

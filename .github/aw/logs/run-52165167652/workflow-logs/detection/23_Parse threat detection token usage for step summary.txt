@@ -1,0 +1,44 @@
+﻿2026-12-27T20:17:00.0681960Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:17:00.0682572Z with:
+2026-12-27T20:17:00.0684168Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'parse_token_usage.cjs'));
+await main();
+
+2026-12-27T20:17:00.0689326Z   github-token: ***
+2026-12-27T20:17:00.0689661Z   debug: false
+2026-12-27T20:17:00.0689982Z   user-agent: actions/github-script
+2026-12-27T20:17:00.0690386Z   result-encoding: json
+2026-12-27T20:17:00.0690712Z   retries: 0
+2026-12-27T20:17:00.0691047Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:17:00.0691473Z env:
+2026-12-27T20:17:00.0691764Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:17:00.0692132Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:17:00.0692498Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:17:00.0692890Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:17:00.0693973Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:17:00.0695057Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:17:00.0695427Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:17:00.0695777Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:17:00.0696570Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:17:00.0697005Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:17:00.0697377Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:17:00.0697864Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-27T20:17:00.0698491Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:17:00.0699001Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 0db5cfb15a87702d
+2026-12-27T20:17:00.0699447Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402557541
+2026-12-27T20:17:00.0699910Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-6myv2L
+2026-12-27T20:17:00.0700357Z   GH_AW_RUNTIME_TMP_ID: 66305:8563193:1001
+2026-12-27T20:17:00.0700772Z   TMPDIR: /tmp/gh-aw-runtime-6myv2L
+2026-12-27T20:17:00.0701496Z   GH_AW_DYNAMIC_SECRET_VALUE_DETECTION_SDK: ***
+2026-12-27T20:17:00.0702119Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-27T20:17:00.0702811Z   GH_AW_TOKEN_USAGE_SUMMARY_TITLE: Threat Detection Token Usage
+2026-12-27T20:17:00.0703297Z   GH_AW_PHASE: detection
+2026-12-27T20:17:00.0703768Z   GH_AW_AGENT_USAGE_PATH: /tmp/gh-aw/threat-detection/detection_usage.json
+2026-12-27T20:17:00.0704453Z   GH_AW_AGENT_USAGE_JSONL_PATH: /tmp/gh-aw/threat-detection/detection_usage.jsonl
+2026-12-27T20:17:00.0704940Z   GH_AW_WRITE_EMPTY_USAGE: true
+2026-12-27T20:17:00.0705271Z ##[endgroup]
+2026-12-27T20:17:00.2037184Z Recorded unavailable token usage evidence
+2026-12-27T20:17:00.2037904Z No token usage data found, skipping summary

@@ -1,0 +1,148 @@
+﻿2026-12-27T20:49:16.4223547Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:49:16.4224831Z with:
+2026-12-27T20:49:16.4231209Z   github-token: ***
+2026-12-27T20:49:16.4233542Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_agent_failure.cjs'));
+await main();
+
+2026-12-27T20:49:16.4236832Z   debug: false
+2026-12-27T20:49:16.4237983Z   user-agent: actions/github-script
+2026-12-27T20:49:16.4238634Z   result-encoding: json
+2026-12-27T20:49:16.4239183Z   retries: 0
+2026-12-27T20:49:16.4239736Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:49:16.4240409Z env:
+2026-12-27T20:49:16.4240902Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:49:16.4241499Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:49:16.4242395Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:49:16.4243091Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:49:16.4244685Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:49:16.4246261Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:49:16.4247336Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:49:16.4247937Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:49:16.4248585Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:49:16.4249303Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:49:16.4250539Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T20:49:16.4252957Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T20:49:16.4254912Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T20:49:16.4256269Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:49:16.4257107Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:49:16.4258779Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:49:16.4259621Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 89888bfc7dfa4976
+2026-12-27T20:49:16.4260346Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404551136
+2026-12-27T20:49:16.4261450Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-27T20:49:16.4262192Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:49:16.4263632Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:49:16.4265890Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:49:16.4267895Z   GH_AW_RUN_URL: https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource/actions/runs/52168841255
+2026-12-27T20:49:16.4268887Z   GH_AW_AGENT_CONCLUSION: failure
+2026-12-27T20:49:16.4269522Z   GH_AW_ACTIVATION_RESULT: success
+2026-12-27T20:49:16.4270438Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:49:16.4271061Z   GH_AW_ENGINE_MODEL: auto
+2026-12-27T20:49:16.4271642Z   GH_AW_ENGINE_MODEL_EFFORT: 
+2026-12-27T20:49:16.4272258Z   GH_AW_MODEL_ROUTING_STATUS: failed
+2026-12-27T20:49:16.4272923Z   GH_AW_ACTION_FAILURE_ISSUE_EXPIRES_HOURS: 0
+2026-12-27T20:49:16.4273610Z   GH_AW_ENGINE_ID: copilot
+2026-12-27T20:49:16.4274817Z   GH_AW_SECRET_VERIFICATION_RESULT: success
+2026-12-27T20:49:16.4278690Z   GH_AW_ENGINE_SECRET_FAILURE_MESSAGE: **Alternative**: If your organization has a Copilot subscription, you can avoid the need for a personal access token by adding a top-level `permissions` block to your workflow file. This enables Copilot inference through the org using the built-in GitHub Actions token.
+
+```yaml
+permissions:
+  copilot-requests: write
+```
+
+See: https://github.github.com/gh-aw/reference/engines/#github-copilot-default
+2026-12-27T20:49:16.4282682Z   GH_AW_CHECKOUT_PR_SUCCESS: true
+2026-12-27T20:49:16.4283324Z   GH_AW_CHECKOUT_PR_INVALIDATED: false
+2026-12-27T20:49:16.4284231Z   GH_AW_AI_CREDITS_RATE_LIMIT_ERROR: false
+2026-12-27T20:49:16.4284912Z   GH_AW_UNKNOWN_MODEL_AI_CREDITS: false
+2026-12-27T20:49:16.4285538Z   GH_AW_AIC: 
+2026-12-27T20:49:16.4286056Z   GH_AW_THREAT_DETECTION_AIC: 
+2026-12-27T20:49:16.4286667Z   GH_AW_DETECTION_JOB_RESULT: success
+2026-12-27T20:49:16.4287679Z   GH_AW_DETECTION_ACCEPTED: false
+2026-12-27T20:49:16.4288309Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:49:16.4288943Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:49:16.4289578Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:49:16.4291076Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:49:16.4291813Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:49:16.4292399Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-27T20:49:16.4293031Z   GH_AW_DEFAULT_CHECKOUT_USES_TRIGGER_REF: true
+2026-12-27T20:49:16.4293747Z   GH_AW_INFERENCE_ACCESS_ERROR: false
+2026-12-27T20:49:16.4294387Z   GH_AW_MCP_POLICY_ERROR: false
+2026-12-27T20:49:16.4294997Z   GH_AW_AGENTIC_ENGINE_TIMEOUT: false
+2026-12-27T20:49:16.4295644Z   GH_AW_MODEL_NOT_SUPPORTED_ERROR: false
+2026-12-27T20:49:16.4296380Z   GH_AW_MODEL_ENDPOINT_MISMATCH_ERROR: false
+2026-12-27T20:49:16.4297593Z   GH_AW_HTTP_400_RESPONSE_ERROR: false
+2026-12-27T20:49:16.4298332Z   GH_AW_MAX_CACHE_MISSES_EXCEEDED: false
+2026-12-27T20:49:16.4299001Z   GH_AW_MISSING_MODEL_PRICING_ERROR: false
+2026-12-27T20:49:16.4299698Z   GH_AW_MISSING_MODEL_PRICING_MODEL_NAME: 
+2026-12-27T20:49:16.4300715Z   GH_AW_SHELL_EXPANSION_GUARD_REJECTED: false
+2026-12-27T20:49:16.4302349Z   GH_AW_ENGINE_API_HOSTS: api.enterprise.githubcopilot.com,api.githubcopilot.com,api.business.githubcopilot.com,api.individual.githubcopilot.com
+2026-12-27T20:49:16.4303822Z   GH_AW_LOCKDOWN_CHECK_FAILED: false
+2026-12-27T20:49:16.4304756Z   GH_AW_OAUTH_TOKEN_CHECK_FAILED: false
+2026-12-27T20:49:16.4305429Z   GH_AW_STALE_LOCK_FILE_FAILED: false
+2026-12-27T20:49:16.4306084Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-12-27T20:49:16.4306783Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: skipped
+2026-12-27T20:49:16.4307661Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_ERROR: 
+2026-12-27T20:49:16.4308643Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 
+2026-12-27T20:49:16.4309347Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 
+2026-12-27T20:49:16.4309983Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 
+2026-12-27T20:49:16.4310660Z   GH_AW_DAILY_AI_CREDITS_CONTINUE_ON_ERROR: false
+2026-12-27T20:49:16.4311377Z   GH_AW_GROUP_REPORTS: false
+2026-12-27T20:49:16.4311977Z   GH_AW_FAILURE_REPORT_AS_ISSUE: true
+2026-12-27T20:49:16.4314597Z   GH_AW_MISSING_TOOL_REPORT_AS_FAILURE: true
+2026-12-27T20:49:16.4315470Z   GH_AW_MISSING_DATA_REPORT_AS_FAILURE: true
+2026-12-27T20:49:16.4316149Z   GH_AW_TIMEOUT_MINUTES: 20
+2026-12-27T20:49:16.4316727Z ##[endgroup]
+2026-12-27T20:49:17.4051142Z [ai-credits] aiCredits source=none GH_AW_AIC=(unset)
+2026-12-27T20:49:18.4084379Z [ai-credits] maxAICredits source=awf_config value=1000
+2026-12-27T20:49:18.4094491Z [ai-credits] rateLimitSignal source=none
+2026-12-27T20:49:18.4096044Z Agent conclusion: failure
+2026-12-27T20:49:18.4096672Z Workflow name: Repo Status
+2026-12-27T20:49:18.4098030Z Workflow ID: repo-status
+2026-12-27T20:49:18.4099231Z Secret verification result: success
+2026-12-27T20:49:18.4171049Z Engine secret failure message: (set)
+2026-12-27T20:49:18.4171722Z Assignment error count: 0
+2026-12-27T20:49:18.4172315Z Assign copilot failure count: 0
+2026-12-27T20:49:18.4173016Z Skill install failure count: 0
+2026-12-27T20:49:18.4173656Z Create discussion error count: 0
+2026-12-27T20:49:18.4174272Z Code push failure count: 0
+2026-12-27T20:49:18.4175898Z Checkout PR success: true
+2026-12-27T20:49:18.4176535Z AI credits: (none)
+2026-12-27T20:49:18.4177075Z Configured max AI credits: 1000
+2026-12-27T20:49:18.4178437Z AI credits rate-limit error: false
+2026-12-27T20:49:18.4179174Z Max AI credits exceeded (harness budget abort): false
+2026-12-27T20:49:18.4180419Z Daily workflow AIC guardrail exceeded: false
+2026-12-27T20:49:18.4181286Z Daily workflow AIC guardrail status: skipped; error detail: (none)
+2026-12-27T20:49:18.4182290Z Daily workflow AIC guardrail continue-on-error (warning mode): false
+2026-12-27T20:49:18.4183129Z Inference access error: false
+2026-12-27T20:49:18.4183752Z MCP policy error: false
+2026-12-27T20:49:18.4184353Z Agentic engine timeout: false
+2026-12-27T20:49:18.4184974Z Model not supported error: false
+2026-12-27T20:49:18.4185755Z HTTP 400 response error: false
+2026-12-27T20:49:18.4186383Z Unknown model AI credits error: false
+2026-12-27T20:49:18.4187364Z Unknown model AI credits sources (audit/output): false/false
+2026-12-27T20:49:18.4188264Z Missing model pricing error: false (model: (unknown))
+2026-12-27T20:49:18.4189027Z Shell expansion guard rejected: false
+2026-12-27T20:49:18.4189681Z Push repo-memory result: 
+2026-12-27T20:49:18.4190508Z App token minting failed (safe_outputs/conclusion/activation): false/false/false
+2026-12-27T20:49:18.4191511Z Lockdown check failed: false
+2026-12-27T20:49:18.4192135Z OAuth token check failed: false
+2026-12-27T20:49:18.4192770Z Stale lock file check failed: false
+2026-12-27T20:49:18.4193407Z Cache memory enabled: false
+2026-12-27T20:49:18.4194056Z Cache memory restored (from restore outputs): false
+2026-12-27T20:49:18.4194798Z Missing tool report-as-failure: true
+2026-12-27T20:49:18.4195451Z Missing data report-as-failure: true
+2026-12-27T20:49:18.4196091Z Agent output content length: 1124
+2026-12-27T20:49:18.4196966Z Agent emitted 1 report_incomplete signal(s) - activating failure handling
+2026-12-27T20:49:18.4204703Z ##[error]The workflow recorded a report_incomplete signal; task completion was not confirmed. A successful agent job does not confirm task completion. Collector classification: engine_driver_failure. Check the conclusion job summary for runtime evidence, if available. Inspect agent_output.json in the agent artifact or run gh aw audit 52168841255 for runtime evidence.
+2026-12-27T20:49:18.4209274Z Searching for pull request from branch: selene-r-oss
+2026-12-27T20:49:18.4210088Z No pull request found for branch: selene-r-oss
+2026-12-27T20:49:18.4210901Z Parent issue creation is disabled (group-reports: false)
+2026-12-27T20:49:18.4212120Z Checking for existing issue with precise failure metadata for title: "[aw] Repo Status: engine driver crashed"
+2026-12-27T20:49:18.4213249Z No existing issue found, creating a new one
+2026-12-27T20:49:18.9222782Z POST /repos/rcdiedjg/Xiaomi_Kernel_OpenSource/issues - 410 with id 1F01:1F337:99287E0:1B8ACCA3:6B3179CE in 194ms
+2026-12-27T20:49:18.9224239Z Generating failure issue footer with aiCredits context: (none)
+2026-12-27T20:49:18.9337791Z ##[warning]Failed to create or update failure tracking issue: Issues has been disabled in this repository. - https://docs.github.com/rest/issues/issues#create-an-issue

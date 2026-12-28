@@ -1,0 +1,230 @@
+﻿2026-12-27T20:44:47.7325047Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-27T20:44:47.7325946Z with:
+2026-12-27T20:44:47.7326419Z   persist-credentials: false
+2026-12-27T20:44:47.7326956Z   fetch-depth: 1
+2026-12-27T20:44:47.7327485Z   repository: rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:44:47.7336568Z   token: ***
+2026-12-27T20:44:47.7337105Z   ssh-strict: true
+2026-12-27T20:44:47.7337572Z   ssh-user: git
+2026-12-27T20:44:47.7338025Z   clean: true
+2026-12-27T20:44:47.7338501Z   sparse-checkout-cone-mode: true
+2026-12-27T20:44:47.7339066Z   fetch-tags: false
+2026-12-27T20:44:47.7339540Z   show-progress: true
+2026-12-27T20:44:47.7340026Z   lfs: false
+2026-12-27T20:44:47.7340741Z   submodules: false
+2026-12-27T20:44:47.7341234Z   set-safe-directory: true
+2026-12-27T20:44:47.7342484Z   allow-unsafe-pr-checkout: false
+2026-12-27T20:44:47.7343361Z env:
+2026-12-27T20:44:47.7343853Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:44:47.7344483Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:44:47.7345067Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:44:47.7345674Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:44:47.7347434Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:44:47.7349587Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:44:47.7350178Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:44:47.7351997Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:44:47.7352632Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:44:47.7353277Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:44:47.7353830Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T20:44:47.7355860Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:44:47.7356793Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:44:47.7361687Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:44:47.7362525Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e357480678fdca2c
+2026-12-27T20:44:47.7363247Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404286323
+2026-12-27T20:44:47.7363837Z ##[endgroup]
+2026-12-27T20:44:48.1445623Z Syncing repository: rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:44:48.1448430Z ##[group]Getting Git version info
+2026-12-27T20:44:48.1450156Z Working directory is '/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource'
+2026-12-27T20:44:48.1452894Z [command]/usr/bin/git version
+2026-12-27T20:44:48.1454075Z git version 2.56.1
+2026-12-27T20:44:48.1456622Z ##[endgroup]
+2026-12-27T20:44:48.1509878Z Temporarily overriding HOME='/home/runner/work/_temp/bc2cf199-8f69-4233-b0a9-589a90408de7' before making global git config changes
+2026-12-27T20:44:48.1513097Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T20:44:48.1530913Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource
+2026-12-27T20:44:48.2018618Z Deleting the contents of '/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource'
+2026-12-27T20:44:48.2028922Z ##[group]Determining repository object format
+2026-12-27T20:44:48.2032095Z ##[endgroup]
+2026-12-27T20:44:48.2032988Z ##[group]Initializing the repository
+2026-12-27T20:44:48.2034545Z [command]/usr/bin/git init /home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource
+2026-12-27T20:44:48.2256510Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-27T20:44:48.7375872Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-27T20:44:48.7377058Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-27T20:44:48.7377850Z hint: call:
+2026-12-27T20:44:48.7379558Z hint:
+2026-12-27T20:44:48.7380575Z hint: 	git config --global init.defaultBranch <name>
+2026-12-27T20:44:48.7381276Z hint:
+2026-12-27T20:44:48.7384551Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-27T20:44:48.7385736Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-27T20:44:48.7390160Z hint:
+2026-12-27T20:44:48.7390957Z hint: 	git branch -m <name>
+2026-12-27T20:44:48.7394857Z hint:
+2026-12-27T20:44:48.7395712Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-27T20:44:48.7399893Z Initialized empty Git repository in /home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git/
+2026-12-27T20:44:48.7410685Z [command]/usr/bin/git remote add origin https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:44:48.7415841Z ##[endgroup]
+2026-12-27T20:44:48.7416712Z ##[group]Disabling automatic garbage collection
+2026-12-27T20:44:48.7417454Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-27T20:44:48.7420704Z ##[endgroup]
+2026-12-27T20:44:48.7422242Z ##[group]Setting up auth
+2026-12-27T20:44:48.7422844Z Removing SSH command configuration
+2026-12-27T20:44:48.7423679Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T20:44:48.7426022Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T20:44:48.7428061Z Removing HTTP extra header
+2026-12-27T20:44:48.7436021Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T20:44:48.7442245Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T20:44:48.7448174Z Removing includeIf entries pointing to credentials config files
+2026-12-27T20:44:48.7449549Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T20:44:48.7451891Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T20:44:48.7455843Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-27T20:44:48.7460663Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git.path /home/runner/work/_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config
+2026-12-27T20:44:48.7465877Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config
+2026-12-27T20:44:48.7471051Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config
+2026-12-27T20:44:48.7476922Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config
+2026-12-27T20:44:48.7480155Z ##[endgroup]
+2026-12-27T20:44:48.7482302Z ##[group]Fetching the repository
+2026-12-27T20:44:48.7484530Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +d449dfeb816ef2e1f17a7e90038207d119d84d48:refs/remotes/origin/selene-r-oss
+2026-12-27T20:45:03.3375526Z From https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:45:03.3414298Z  * [new ref]             d449dfeb816ef2e1f17a7e90038207d119d84d48 -> origin/selene-r-oss
+2026-12-27T20:45:03.3466283Z [command]/usr/bin/git branch --list --remote origin/selene-r-oss
+2026-12-27T20:45:03.3506669Z   origin/selene-r-oss
+2026-12-27T20:45:03.3706798Z [command]/usr/bin/git rev-parse refs/remotes/origin/selene-r-oss
+2026-12-27T20:45:03.3739985Z d449dfeb816ef2e1f17a7e90038207d119d84d48
+2026-12-27T20:45:03.3830045Z ##[endgroup]
+2026-12-27T20:45:03.3837624Z ##[group]Determining the checkout info
+2026-12-27T20:45:03.3838945Z ##[endgroup]
+2026-12-27T20:45:03.3842360Z [command]/usr/bin/git sparse-checkout disable
+2026-12-27T20:45:03.4114203Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-27T20:45:03.4174350Z ##[group]Checking out the ref
+2026-12-27T20:45:03.4184853Z [command]/usr/bin/git checkout --progress --force -B selene-r-oss refs/remotes/origin/selene-r-oss
+2026-12-27T20:45:04.4945378Z Updating files:  12% (9545/74465)
+2026-12-27T20:45:04.5493587Z Updating files:  13% (9681/74465)
+2026-12-27T20:45:04.6083774Z Updating files:  14% (10426/74465)
+2026-12-27T20:45:04.6708584Z Updating files:  15% (11170/74465)
+2026-12-27T20:45:04.7117620Z Updating files:  16% (11915/74465)
+2026-12-27T20:45:04.8207886Z Updating files:  17% (12660/74465)
+2026-12-27T20:45:05.0481671Z Updating files:  18% (13404/74465)
+2026-12-27T20:45:05.2438049Z Updating files:  19% (14149/74465)
+2026-12-27T20:45:05.3218051Z Updating files:  20% (14893/74465)
+2026-12-27T20:45:05.3982350Z Updating files:  21% (15638/74465)
+2026-12-27T20:45:05.4728648Z Updating files:  22% (16383/74465)
+2026-12-27T20:45:05.4845919Z Updating files:  23% (17127/74465)
+2026-12-27T20:45:05.5446401Z Updating files:  23% (17241/74465)
+2026-12-27T20:45:05.7229282Z Updating files:  24% (17872/74465)
+2026-12-27T20:45:05.9713491Z Updating files:  25% (18617/74465)
+2026-12-27T20:45:06.0072062Z Updating files:  26% (19361/74465)
+2026-12-27T20:45:06.0981874Z Updating files:  27% (20106/74465)
+2026-12-27T20:45:06.2001064Z Updating files:  28% (20851/74465)
+2026-12-27T20:45:06.3163067Z Updating files:  29% (21595/74465)
+2026-12-27T20:45:06.4136775Z Updating files:  30% (22340/74465)
+2026-12-27T20:45:06.4841753Z Updating files:  31% (23085/74465)
+2026-12-27T20:45:06.5387298Z Updating files:  31% (23450/74465)
+2026-12-27T20:45:06.6201988Z Updating files:  32% (23829/74465)
+2026-12-27T20:45:06.6973147Z Updating files:  33% (24574/74465)
+2026-12-27T20:45:06.7875898Z Updating files:  34% (25319/74465)
+2026-12-27T20:45:07.1927217Z Updating files:  35% (26063/74465)
+2026-12-27T20:45:07.3303695Z Updating files:  36% (26808/74465)
+2026-12-27T20:45:07.4347105Z Updating files:  37% (27553/74465)
+2026-12-27T20:45:07.4863441Z Updating files:  38% (28297/74465)
+2026-12-27T20:45:07.5481771Z Updating files:  38% (28646/74465)
+2026-12-27T20:45:07.6319932Z Updating files:  39% (29042/74465)
+2026-12-27T20:45:07.7093960Z Updating files:  40% (29786/74465)
+2026-12-27T20:45:07.8104700Z Updating files:  41% (30531/74465)
+2026-12-27T20:45:07.9436621Z Updating files:  42% (31276/74465)
+2026-12-27T20:45:08.0386737Z Updating files:  43% (32020/74465)
+2026-12-27T20:45:08.1104961Z Updating files:  44% (32765/74465)
+2026-12-27T20:45:08.1868929Z Updating files:  45% (33510/74465)
+2026-12-27T20:45:08.3081617Z Updating files:  46% (34254/74465)
+2026-12-27T20:45:08.3627075Z Updating files:  47% (34999/74465)
+2026-12-27T20:45:08.4320259Z Updating files:  48% (35744/74465)
+2026-12-27T20:45:08.4841337Z Updating files:  49% (36488/74465)
+2026-12-27T20:45:08.5230109Z Updating files:  49% (36953/74465)
+2026-12-27T20:45:08.5878778Z Updating files:  50% (37233/74465)
+2026-12-27T20:45:08.6478079Z Updating files:  51% (37978/74465)
+2026-12-27T20:45:08.6957555Z Updating files:  52% (38722/74465)
+2026-12-27T20:45:08.7616933Z Updating files:  53% (39467/74465)
+2026-12-27T20:45:08.8364600Z Updating files:  54% (40212/74465)
+2026-12-27T20:45:08.9354195Z Updating files:  55% (40956/74465)
+2026-12-27T20:45:08.9956340Z Updating files:  56% (41701/74465)
+2026-12-27T20:45:09.0587584Z Updating files:  57% (42446/74465)
+2026-12-27T20:45:09.1255140Z Updating files:  58% (43190/74465)
+2026-12-27T20:45:09.1926123Z Updating files:  59% (43935/74465)
+2026-12-27T20:45:09.2922139Z Updating files:  60% (44679/74465)
+2026-12-27T20:45:09.3429786Z Updating files:  61% (45424/74465)
+2026-12-27T20:45:09.4415530Z Updating files:  62% (46169/74465)
+2026-12-27T20:45:09.4842094Z Updating files:  63% (46913/74465)
+2026-12-27T20:45:10.2337715Z Updating files:  63% (47112/74465)
+2026-12-27T20:45:10.3715484Z Updating files:  64% (47658/74465)
+2026-12-27T20:45:10.4837820Z Updating files:  65% (48403/74465)
+2026-12-27T20:45:10.4851321Z Updating files:  66% (49147/74465)
+2026-12-27T20:45:10.5891019Z Updating files:  66% (49148/74465)
+2026-12-27T20:45:10.6998356Z Updating files:  67% (49892/74465)
+2026-12-27T20:45:10.7845216Z Updating files:  68% (50637/74465)
+2026-12-27T20:45:10.8766836Z Updating files:  69% (51381/74465)
+2026-12-27T20:45:10.9396859Z Updating files:  70% (52126/74465)
+2026-12-27T20:45:11.0455839Z Updating files:  71% (52871/74465)
+2026-12-27T20:45:11.1802828Z Updating files:  72% (53615/74465)
+2026-12-27T20:45:11.3049744Z Updating files:  73% (54360/74465)
+2026-12-27T20:45:11.4127470Z Updating files:  74% (55105/74465)
+2026-12-27T20:45:11.4841120Z Updating files:  75% (55849/74465)
+2026-12-27T20:45:11.4971430Z Updating files:  75% (56456/74465)
+2026-12-27T20:45:11.5761370Z Updating files:  76% (56594/74465)
+2026-12-27T20:45:11.6503673Z Updating files:  77% (57339/74465)
+2026-12-27T20:45:11.7492723Z Updating files:  78% (58083/74465)
+2026-12-27T20:45:11.8337088Z Updating files:  79% (58828/74465)
+2026-12-27T20:45:11.9261864Z Updating files:  80% (59572/74465)
+2026-12-27T20:45:12.0218366Z Updating files:  81% (60317/74465)
+2026-12-27T20:45:12.1739872Z Updating files:  82% (61062/74465)
+2026-12-27T20:45:12.2209873Z Updating files:  83% (61806/74465)
+2026-12-27T20:45:12.2820299Z Updating files:  84% (62551/74465)
+2026-12-27T20:45:12.3492788Z Updating files:  85% (63296/74465)
+2026-12-27T20:45:12.4469320Z Updating files:  86% (64040/74465)
+2026-12-27T20:45:12.4841728Z Updating files:  87% (64785/74465)
+2026-12-27T20:45:12.5424872Z Updating files:  87% (65001/74465)
+2026-12-27T20:45:12.6237441Z Updating files:  88% (65530/74465)
+2026-12-27T20:45:12.7436501Z Updating files:  89% (66274/74465)
+2026-12-27T20:45:12.8326712Z Updating files:  90% (67019/74465)
+2026-12-27T20:45:12.9096868Z Updating files:  91% (67764/74465)
+2026-12-27T20:45:13.0405019Z Updating files:  92% (68508/74465)
+2026-12-27T20:45:13.1864509Z Updating files:  93% (69253/74465)
+2026-12-27T20:45:13.3727493Z Updating files:  94% (69998/74465)
+2026-12-27T20:45:13.4964241Z Updating files:  95% (70742/74465)
+2026-12-27T20:45:13.6768745Z Updating files:  95% (71072/74465)
+2026-12-27T20:45:13.8306786Z Updating files:  96% (71487/74465)
+2026-12-27T20:45:14.0698103Z Updating files:  97% (72232/74465)
+2026-12-27T20:45:14.2170281Z Updating files:  98% (72976/74465)
+2026-12-27T20:45:14.3315883Z Updating files:  99% (73721/74465)
+2026-12-27T20:45:14.3319088Z Updating files: 100% (74465/74465)
+2026-12-27T20:45:14.3319497Z Updating files: 100% (74465/74465), done.
+2026-12-27T20:45:15.9545311Z Switched to a new branch 'selene-r-oss'
+2026-12-27T20:45:15.9546090Z branch 'selene-r-oss' set up to track 'origin/selene-r-oss'.
+2026-12-27T20:45:15.9696067Z ##[endgroup]
+2026-12-27T20:45:15.9745176Z [command]/usr/bin/git log -1 --format=%H
+2026-12-27T20:45:15.9768487Z d449dfeb816ef2e1f17a7e90038207d119d84d48
+2026-12-27T20:45:15.9885017Z ##[group]Removing auth
+2026-12-27T20:45:15.9940974Z Removing SSH command configuration
+2026-12-27T20:45:15.9944317Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T20:45:15.9986912Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T20:45:16.0203163Z Removing HTTP extra header
+2026-12-27T20:45:16.0216043Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T20:45:16.0249611Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T20:45:16.0520113Z Removing includeIf entries pointing to credentials config files
+2026-12-27T20:45:16.0525602Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T20:45:16.0704484Z includeif.gitdir:/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git.path
+2026-12-27T20:45:16.0705554Z includeif.gitdir:/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git/worktrees/*.path
+2026-12-27T20:45:16.0706315Z includeif.gitdir:/github/workspace/.git.path
+2026-12-27T20:45:16.0706816Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-27T20:45:16.0730261Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git.path
+2026-12-27T20:45:16.0768139Z /home/runner/work/_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config
+2026-12-27T20:45:16.0788372Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-0bf0789f\-d434\-4e9f\-908b\-a33459cae3ce\.config
+2026-12-27T20:45:16.1271757Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git/worktrees/*.path
+2026-12-27T20:45:16.1291102Z /home/runner/work/_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config
+2026-12-27T20:45:16.1338390Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Xiaomi_Kernel_OpenSource/Xiaomi_Kernel_OpenSource/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-0bf0789f\-d434\-4e9f\-908b\-a33459cae3ce\.config
+2026-12-27T20:45:18.0146732Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-27T20:45:18.0213326Z /github/runner_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config
+2026-12-27T20:45:18.0228146Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-0bf0789f\-d434\-4e9f\-908b\-a33459cae3ce\.config
+2026-12-27T20:45:18.4226467Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-27T20:45:18.4295809Z /github/runner_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config
+2026-12-27T20:45:18.4310203Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-0bf0789f\-d434\-4e9f\-908b\-a33459cae3ce\.config
+2026-12-27T20:45:19.1629353Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T20:45:19.1913386Z Removing credentials config '/home/runner/work/_temp/git-credentials-0bf0789f-d434-4e9f-908b-a33459cae3ce.config'
+2026-12-27T20:45:19.1930788Z ##[endgroup]

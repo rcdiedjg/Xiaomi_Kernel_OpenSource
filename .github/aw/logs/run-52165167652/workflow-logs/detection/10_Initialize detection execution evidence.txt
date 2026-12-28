@@ -1,0 +1,23 @@
+﻿2026-12-27T20:15:58.6210682Z ##[group]Run mkdir -p "/tmp/gh-aw/threat-detection"
+2026-12-27T20:15:58.6211094Z [36;1mmkdir -p "/tmp/gh-aw/threat-detection"[0m
+2026-12-27T20:15:58.6211467Z [36;1mevidence_tmp="/tmp/gh-aw/threat-detection/execution.json.tmp"[0m
+2026-12-27T20:15:58.6212115Z [36;1mprintf '{"version":1,"component":"detection","run_id":%s,"run_attempt":%s,"state":"not_started"}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$evidence_tmp"[0m
+2026-12-27T20:15:58.6212749Z [36;1mmv "$evidence_tmp" "/tmp/gh-aw/threat-detection/execution.json"[0m
+2026-12-27T20:15:58.6246077Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:15:58.6246536Z env:
+2026-12-27T20:15:58.6246740Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:15:58.6246996Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:15:58.6247236Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:15:58.6247480Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:15:58.6248167Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:15:58.6249044Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:15:58.6249294Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:15:58.6249523Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:15:58.6249799Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:15:58.6250087Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:15:58.6250327Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:15:58.6250648Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-27T20:15:58.6251042Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:15:58.6251373Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 0db5cfb15a87702d
+2026-12-27T20:15:58.6251666Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402557541
+2026-12-27T20:15:58.6251920Z ##[endgroup]

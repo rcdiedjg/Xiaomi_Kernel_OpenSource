@@ -1,0 +1,50 @@
+﻿2026-12-27T20:14:03.5535166Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:14:03.5541397Z with:
+2026-12-27T20:14:03.5542600Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_workflow_timestamp_api.cjs'));
+await main();
+
+2026-12-27T20:14:03.5546497Z   github-token: ***
+2026-12-27T20:14:03.5546728Z   debug: false
+2026-12-27T20:14:03.5546944Z   user-agent: actions/github-script
+2026-12-27T20:14:03.5547234Z   result-encoding: json
+2026-12-27T20:14:03.5547450Z   retries: 0
+2026-12-27T20:14:03.5547678Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:14:03.5547962Z env:
+2026-12-27T20:14:03.5548157Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:14:03.5548404Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:14:03.5548652Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:14:03.5548931Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:14:03.5549691Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:14:03.5550452Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:14:03.5550695Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:14:03.5550929Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:14:03.5551188Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:14:03.5551482Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:14:03.5551736Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T20:14:03.5551983Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:14:03.5552344Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:14:03.5552792Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:14:03.5553136Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 3154de795ea516d9
+2026-12-27T20:14:03.5553439Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402415812
+2026-12-27T20:14:03.5553728Z   GH_AW_WORKFLOW_FILE: repo-status.lock.yml
+2026-12-27T20:14:03.5554295Z   GH_AW_CONTEXT_WORKFLOW_REF: rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss
+2026-12-27T20:14:03.5554845Z ##[endgroup]
+2026-12-27T20:14:03.7830148Z Checking for stale lock file using frontmatter hash:
+2026-12-27T20:14:03.7835035Z   Source: .github/workflows/repo-status.md
+2026-12-27T20:14:03.7838036Z   Lock file: .github/workflows/repo-status.lock.yml
+2026-12-27T20:14:03.7841562Z Using immutable workflow revision from GITHUB_WORKFLOW_SHA: d449dfeb816ef2e1f17a7e90038207d119d84d48
+2026-12-27T20:14:03.7908864Z Env workflow ref already identifies this workflow, skipping referenced_workflows API lookup
+2026-12-27T20:14:03.7912137Z GITHUB_WORKFLOW_REF: rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss
+2026-12-27T20:14:03.7915190Z GH_AW_CONTEXT_WORKFLOW_REF: rcdiedjg/Xiaomi_Kernel_OpenSource/.github/workflows/repo-status.lock.yml@refs/heads/selene-r-oss (available as env fallback)
+2026-12-27T20:14:03.7918332Z GITHUB_REPOSITORY: rcdiedjg/Xiaomi_Kernel_OpenSource
+2026-12-27T20:14:03.7921287Z Resolved source repo: rcdiedjg/Xiaomi_Kernel_OpenSource @ d449dfeb816ef2e1f17a7e90038207d119d84d48
+2026-12-27T20:14:03.7926214Z Same-repo invocation: checking out rcdiedjg/Xiaomi_Kernel_OpenSource @ d449dfeb816ef2e1f17a7e90038207d119d84d48
+2026-12-27T20:14:04.2659236Z Frontmatter hash comparison:
+2026-12-27T20:14:04.2663681Z   Lock file hash:    a5e6ba672ec8d07c16c692d99230b6f88314109f12780d6b30cb47dfbf7919ba
+2026-12-27T20:14:04.2666764Z   Recomputed hash:   a5e6ba672ec8d07c16c692d99230b6f88314109f12780d6b30cb47dfbf7919ba
+2026-12-27T20:14:04.2669568Z   Status: ✅ Hashes match
+2026-12-27T20:14:04.2672110Z ✅ Lock file is up to date (hashes match)

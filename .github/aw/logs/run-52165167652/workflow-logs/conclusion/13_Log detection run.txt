@@ -1,0 +1,55 @@
+﻿2026-12-27T20:17:41.5534616Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:17:41.5535531Z with:
+2026-12-27T20:17:41.5539609Z   github-token: ***
+2026-12-27T20:17:41.5541707Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_detection_runs.cjs'));
+await main();
+
+2026-12-27T20:17:41.5544132Z   debug: false
+2026-12-27T20:17:41.5544652Z   user-agent: actions/github-script
+2026-12-27T20:17:41.5545230Z   result-encoding: json
+2026-12-27T20:17:41.5545730Z   retries: 0
+2026-12-27T20:17:41.5546233Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:17:41.5546848Z env:
+2026-12-27T20:17:41.5547302Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:17:41.5547863Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:17:41.5548412Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:17:41.5548983Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:17:41.5550384Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52165167652,github.run_id=52165167652,gh-aw.engine.id=copilot
+2026-12-27T20:17:41.5551796Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:17:41.5552338Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:17:41.5552869Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:17:41.5553462Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:17:41.5554312Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:17:41.5555433Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","safe_outputs":"safe_outputs"}
+2026-12-27T20:17:41.5557111Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"failure"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-27T20:17:41.5558615Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"safe_outputs":true}
+2026-12-27T20:17:41.5559591Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:17:41.5560331Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:17:41.5561229Z   GITHUB_AW_OTEL_TRACE_ID: 15cda562fbf7f8a2f36647c48acd3aa0
+2026-12-27T20:17:41.5561966Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 08c1c2cb97aa3e98
+2026-12-27T20:17:41.5562616Z   GITHUB_AW_OTEL_JOB_START_MS: 1798402657091
+2026-12-27T20:17:41.5563282Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-27T20:17:41.5564130Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:17:41.5565095Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/repo-status.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-27T20:17:41.5566659Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/repo-status.md
+2026-12-27T20:17:41.5568103Z   GH_AW_RUN_URL: https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource/actions/runs/52165167652
+2026-12-27T20:17:41.5569009Z   GH_AW_DETECTION_CONCLUSION: warning
+2026-12-27T20:17:41.5569615Z   GH_AW_DETECTION_REASON: agent_failure
+2026-12-27T20:17:41.5570218Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-27T20:17:41.5570767Z   GH_AW_DETECTION_MODELS: []
+2026-12-27T20:17:41.5571344Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-27T20:17:41.5571976Z   GH_AW_RUN_DETECTION: true
+2026-12-27T20:17:41.5572480Z ##[endgroup]
+2026-12-27T20:17:41.7400833Z Detection conclusion: warning
+2026-12-27T20:17:41.7409644Z Detection category: detector_execution_failure
+2026-12-27T20:17:41.7413312Z Workflow name: Repo Status
+2026-12-27T20:17:41.7416809Z Run URL: https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource/actions/runs/52165167652
+2026-12-27T20:17:41.7420073Z Detection problem detected (warning), posting to tracking issue
+2026-12-27T20:17:41.7430677Z Searching for detection runs issue: "[aw] Detection Runs"
+2026-12-27T20:17:42.2085924Z No detection runs issue found, creating one
+2026-12-27T20:17:42.5802486Z POST /repos/rcdiedjg/Xiaomi_Kernel_OpenSource/issues - 410 with id 10C0:1FF91C:46F21D3:CC7681B:6B317266 in 232ms
+2026-12-27T20:17:42.5812250Z ##[warning]Could not create detection runs issue: Issues has been disabled in this repository. - https://docs.github.com/rest/issues/issues#create-an-issue

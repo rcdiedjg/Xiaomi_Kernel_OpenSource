@@ -1,0 +1,29 @@
+﻿2026-12-27T20:47:45.4638161Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/prepare_detection_inputs.sh" "${RUNNER_TEMP}/gh-aw-detection-activation" "/tmp/gh-aw"
+2026-12-27T20:47:45.4638914Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/prepare_detection_inputs.sh" "${RUNNER_TEMP}/gh-aw-detection-activation" "/tmp/gh-aw"[0m
+2026-12-27T20:47:45.4672124Z shell: /usr/bin/bash -e {0}
+2026-12-27T20:47:45.4672357Z env:
+2026-12-27T20:47:45.4672544Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:47:45.4672792Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:47:45.4673008Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:47:45.4673436Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:47:45.4674061Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:47:45.4674672Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:47:45.4674895Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:47:45.4675107Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:47:45.4675381Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:47:45.4675634Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:47:45.4675844Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:47:45.4676151Z   GH_AW_NODE: /home/runner/actions-runner/extracted/externals/node24/bin/node
+2026-12-27T20:47:45.4676505Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:47:45.4676844Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 1245d9aba8429dc7
+2026-12-27T20:47:45.4677106Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404449734
+2026-12-27T20:47:45.4677352Z   ACTIVATION_DOWNLOAD_OUTCOME: success
+2026-12-27T20:47:45.4677577Z ##[endgroup]
+2026-12-27T20:47:45.5818763Z Prepared threat detection files:
+2026-12-27T20:47:45.5849270Z total 24
+2026-12-27T20:47:45.5849576Z drwxr-xr-x 3 runner runner 4096 Dec 27 20:47 .
+2026-12-27T20:47:45.5849912Z drwxr-xr-x 9 runner runner 4096 Dec 27 20:47 ..
+2026-12-27T20:47:45.5850236Z -rw-r--r-- 1 runner runner 1124 Dec 27 20:47 agent_output.json
+2026-12-27T20:47:45.5850595Z drwxr-xr-x 2 runner runner 4096 Dec 27 20:47 aw-prompts
+2026-12-27T20:47:45.5850927Z -rw-r--r-- 1 runner runner 2048 Dec 27 20:47 aw_info.json
+2026-12-27T20:47:45.5851253Z -rw-r--r-- 1 runner runner   97 Dec 27 20:47 execution.json

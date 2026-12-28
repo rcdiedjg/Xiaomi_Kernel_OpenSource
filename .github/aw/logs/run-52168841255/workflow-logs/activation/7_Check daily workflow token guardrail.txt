@@ -1,0 +1,43 @@
+﻿2026-12-27T20:44:46.8888427Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-27T20:44:46.8889350Z with:
+2026-12-27T20:44:46.8893704Z   github-token: ***
+2026-12-27T20:44:46.8895950Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_daily_aic_workflow_guardrail.cjs'));
+await main();
+
+2026-12-27T20:44:46.8898314Z   debug: false
+2026-12-27T20:44:46.8898793Z   user-agent: actions/github-script
+2026-12-27T20:44:46.8899349Z   result-encoding: json
+2026-12-27T20:44:46.8899827Z   retries: 0
+2026-12-27T20:44:46.8900576Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-27T20:44:46.8901242Z env:
+2026-12-27T20:44:46.8901701Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-27T20:44:46.8902267Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-27T20:44:46.8902822Z   GH_AW_OTEL_METRICS: true
+2026-12-27T20:44:46.8903408Z   OTEL_SERVICE_NAME: gh-aw.repo-status
+2026-12-27T20:44:46.8904860Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=Repo%20Status,gh-aw.repository=rcdiedjg/Xiaomi_Kernel_OpenSource,gh-aw.run.id=52168841255,github.run_id=52168841255,gh-aw.engine.id=copilot
+2026-12-27T20:44:46.8906324Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-27T20:44:46.8906870Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-27T20:44:46.8907390Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-27T20:44:46.8907966Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-27T20:44:46.8908625Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-27T20:44:46.8909179Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-27T20:44:46.8909741Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-27T20:44:46.8910692Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-27T20:44:46.8911640Z   GITHUB_AW_OTEL_TRACE_ID: 7b6dbbafbd490e26c5ff848146911f0e
+2026-12-27T20:44:46.8912374Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e357480678fdca2c
+2026-12-27T20:44:46.8913065Z   GITHUB_AW_OTEL_JOB_START_MS: 1798404286323
+2026-12-27T20:44:46.8913682Z   GH_AW_WORKFLOW_NAME: Repo Status
+2026-12-27T20:44:46.8914255Z   GH_AW_WORKFLOW_ID: repo-status
+2026-12-27T20:44:46.8915124Z   GH_AW_RUN_URL: https://github.com/rcdiedjg/Xiaomi_Kernel_OpenSource/actions/runs/52168841255
+2026-12-27T20:44:46.8916034Z   GH_AW_WORKFLOW_DISPATCH_AW_CONTEXT: 
+2026-12-27T20:44:46.8916622Z   GH_AW_HAS_SLASH_COMMAND: false
+2026-12-27T20:44:46.8917185Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-27T20:44:46.8922373Z   GH_AW_GITHUB_TOKEN: ***
+2026-12-27T20:44:46.8923003Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-27T20:44:46.8923529Z ##[endgroup]
+2026-12-27T20:44:47.1156339Z [daily-workflow-aic] Resolved daily AIC guardrail limits: {"dailyAICThreshold":5000,"perRunMaxAICredits":1000,"perRunFallbackAvailable":true}
+2026-12-27T20:44:47.1167943Z Skipping daily workflow AI Credits guardrail for manual or command-driven runs.
