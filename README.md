@@ -15,7 +15,7 @@ HackMD 使用方式：整份複製到新筆記，再選擇「簡報模式／Slid
 
 ---
 
-## 1. 專案動機（0:00–1:00）
+## 1. 專案動機
 
 以 Xiaomi **Selene（Redmi 10 Prime）ARM64 Kernel** 為實作對象。修改後，維護者通常需要：
 
@@ -34,7 +34,7 @@ HackMD 使用方式：整份複製到新筆記，再選擇「簡報模式／Slid
 
 ---
 
-## 2. 核心技術分工（1:00–1:30）
+## 2. 核心技術分工
 
 | 技術 | 在本專案中的角色 |
 | --- | --- |
@@ -46,7 +46,7 @@ HackMD 使用方式：整份複製到新筆記，再選擇「簡報模式／Slid
 
 ---
 
-## 3. Markdown 如何變成 Actions？（1:30–2:00）
+## 3. Markdown 如何變成 Actions？
 
 ```text
 workflow.md（自然語言＋YAML）
@@ -61,7 +61,7 @@ workflow.md（自然語言＋YAML）
 
 ---
 
-## 4. Kernel 建置與修復架構（2:00–3:00）
+## 4. Kernel 建置與修復架構
 
 ```text
 安裝相依套件 → 擷取 diff（push 或手動觸發）
@@ -80,7 +80,7 @@ AI Agent：kernel-env 修復環境 ↔ kernel-build 建置
 
 ---
 
-## 5. 只修編譯環境的有限度迴圈（3:00–4:00）
+## 5. 只修編譯環境的有限度迴圈
 
 - 修復對象是工具鏈、套件、設定與生成前置條件；允許修改 `selene_defconfig`、Kconfig、Kbuild、Makefile、`*.mk` 及 `build.config.*`。
 - **禁止修改 C 原始碼、header 或 assembly**；真正的原始碼錯誤應回報 `noop`，不能偽裝成環境問題。
@@ -90,7 +90,7 @@ AI Agent：kernel-env 修復環境 ↔ kernel-build 建置
 
 ---
 
-## 6. 獨立驗證與可稽核證據（4:00–4:30）
+## 6. 獨立驗證與可稽核證據
 
 - Agent 結束後，Actions 先拒絕範圍外的儲存庫修改，再檢查次數與成功標記，最後重新建置。
 - 後置驗證是建立 PR 的**必要條件之一**，不是保證一定會產生 PR。
@@ -104,7 +104,7 @@ AI Agent：kernel-env 修復環境 ↔ kernel-build 建置
 
 ---
 
-## 7. 實際展示路徑（4:30–5:30）
+## 7. 實際展示路徑
 
 1. 開啟 Actions Run，說明觸發事件與 Agent 執行日誌。
 2. 指出實際編譯錯誤、Agent 的判斷、`kernel-env` 修復命令及前後 diff。
@@ -115,7 +115,7 @@ AI Agent：kernel-env 修復環境 ↔ kernel-build 建置
 
 ---
 
-## 8. 安全與控制機制（5:30–6:30）
+## 8. 安全與控制機制
 
 | 機制 | 做法與作用 |
 | --- | --- |
@@ -128,7 +128,7 @@ AI Agent：kernel-env 修復環境 ↔ kernel-build 建置
 
 ---
 
-## 9. 第二個應用：Repo Status（6:30–7:15）
+## 9. 第二個應用：Repo Status
 
 ```text
 手動觸發
@@ -145,7 +145,7 @@ Safe Outputs 建立 [repo-status] Issue，並關閉舊報告
 
 ---
 
-## 10. 預期效益與現有限制（7:15–7:40）
+## 10. 預期效益與現有限制
 
 ### 預期效益
 
@@ -161,7 +161,7 @@ Safe Outputs 建立 [repo-status] Issue，並關閉舊報告
 
 ---
 
-## 11. 結論（7:40–8:00）
+## 11. 結論
 
 > 本專案的重點不只是讓 AI 會修改程式，而是建立一套「有明確目標、可用工具、必要限制、獨立驗證及人工審查」的 Agent 工作流程。
 
@@ -173,7 +173,7 @@ Safe Outputs 建立 [repo-status] Issue，並關閉舊報告
 
 ---
 
-## 附錄 A. 檔案導覽與設定（不計入 8 分鐘）
+## 附錄 A. 檔案導覽與設定
 
 ```text
 .github/workflows/
