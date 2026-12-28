@@ -54,7 +54,7 @@ workflow.md（自然語言＋YAML）
 
 ---
 
-## 4. Kernel 純編譯架構
+## 4. Kernel 編譯架構
 
 ```text
 push（限定分支與路徑）或手動觸發
