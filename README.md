@@ -5,13 +5,11 @@ HackMD 使用方式：整份複製到新筆記，再選擇「簡報模式／Slid
 -->
 
 # GitHub Actions × AI Agent
-## 以 Agentic Workflows 自動修復 Selene Kernel 編譯環境
+## Selene Kernel 編譯環境自動修復
 
-**期末專案報告｜2026/12/29｜報告時間：8 分鐘**
+**Agentic Workflows**
 
-> 把重複性的 Kernel 建置、環境錯誤分析與專案狀態整理交給自動化流程，同時透過權限限制、獨立驗證及人工審查，保留人類對最終變更的控制權。
-
-**本專案不是讓 AI 直接接管儲存庫，也不是以 AI 取代人工審查。**
+<small>自動化、獨立驗證與人工審查；AI 輔助，人類保留最終控制權。</small>
 
 ---
 
@@ -210,7 +208,23 @@ git diff -- .github/workflows
 
 - **GitHub：**直接開啟 `README.md`，各個 `---` 會顯示為章節分隔線。
 - **HackMD：**整份複製到新筆記，選擇「簡報模式／Slide Mode」；相同的 `---` 會變成換頁。
-- 有標示時間的頁面依序進行報告；後面的附錄是補充資料，不必全部口頭報告。
+- 正式頁面依序進行報告；後面的附錄是補充資料，不必全部口頭報告。
+
+### HackMD 建議顯示設定
+
+在 HackMD 的 **Share → Customize slides** 貼上下列設定，可縮小整體字級、取消垂直置中，避免底部裁切。新版 HackMD 會把這些設定保存在筆記中，重新建立筆記時需再設定一次。
+
+```yaml
+theme: white
+transition: slide
+width: 1600
+height: 900
+margin: 0.03
+center: false
+controls: true
+progress: true
+allottedMinutes: 8
+```
 
 ### 參考資料
 
