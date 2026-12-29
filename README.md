@@ -4,26 +4,29 @@ HackMD 使用方式：整份複製到新筆記，再選擇「簡報模式／Slid
 主題、轉場與計時可在 HackMD 的分享選單中設定，因此這裡不放 YAML front matter。
 -->
 
-# GitHub Actions
-## Selene Kernel 自動編譯
+# GitHub Actions × AI Agent
+## Selene Kernel 建置與 Defconfig 提案
+
+<small>AI 審查變更、固定步驟編譯，成功後才可能建立草稿 PR。</small>
 
 ---
 
 ## 1. 專案動機
 
-以 Xiaomi **Selene（Redmi 10 Prime）ARM64 Kernel** 為實作對象。修改後，維護者通常需要：
+以 Xiaomi **Selene（Redmi 10 Prime）ARM64 Kernel** 為實作對象。Kernel 變更後，維護者通常需要：
 
-1. 檢查變更內容、準備交叉編譯環境。
-2. 執行 `selene_defconfig` 並建置 `Image.gz`。
-3. 查看建置日誌，下載設定檔與映像檔。
+1. 檢查此次 push 或手動觸發的 diff。
+2. 判斷是否需要微調 `arch/arm64/configs/selene_defconfig`。
+3. 執行 `selene_defconfig` 並建置 `Image.gz`。
+4. 查看日誌與產物，再人工審查草稿 PR。
 
 ### 專案目標
 
-- 透過 push 或手動觸發，自動執行 ARM64 Kernel 編譯。
-- 統一工具鏈與建置命令，減少手動操作。
-- 保存日誌、設定檔與 `Image.gz`，方便後續檢查。
+- 自動擷取觸發範圍的變更，交給 AI Agent 審查。
+- 必要時只對 `selene_defconfig` 進行最小、有證據支援的調整。
+- 由固定步驟建置，並保存日誌、設定檔與映像檔。
 
-> **原則：這個流程只負責編譯與保存結果；後續判斷保留給人類。**
+> **原則：AI 可提出有限度的設定變更；PR 需通過建置門檻，最終仍由人類審查。**
 
 ---
 
@@ -31,11 +34,11 @@ HackMD 使用方式：整份複製到新筆記，再選擇「簡報模式／Slid
 
 | 技術 | 在本專案中的角色 |
 | --- | --- |
-| GitHub Actions | 安裝工具、執行 Kernel 編譯、保存日誌與產物。 |
-| AI Agent | 用於 Repo Status，讀取儲存庫活動並整理報告，不負責修改 Kernel。 |
+| GitHub Actions | 安裝工具、擷取 diff、執行固定建置、上傳產物。 |
+| AI Agent | 審查觸發變更；必要時微調 `selene_defconfig`，或回報 `noop`。 |
 | Agentic Workflows（gh-aw） | 以 Markdown 搭配 YAML 描述目標、工具、權限與輸出範圍。 |
-| Safe Outputs | 用於建立 Repo Status Issue，分開「分析能力」與「寫入權限」。 |
-| GitHub MCP | 以可控方式讀取儲存庫、Issue 與 PR 等資訊。 |
+| Safe Outputs | 依規則建立 Kernel 草稿 PR，以及 Repo Status Issue。 |
+| GitHub MCP | 讀取儲存庫、Issue 與 PR，並協助檢查重複提案。 |
 
 ---
 
@@ -54,62 +57,61 @@ workflow.md（自然語言＋YAML）
 
 ---
 
-## 4. Kernel 編譯架構
+## 4. Kernel 實際執行架構
 
 ```text
-push（限定分支與路徑）或手動觸發
+push（selene-r-oss 且路徑符合）或手動觸發
   ↓
-安裝 ARM64 交叉編譯工具
+安裝建置套件 → 擷取此次觸發的 diff
   ↓
-執行 selene_defconfig
+AI Agent 審查 → 必要時微調 selene_defconfig
   ↓
-建置 Image.gz
+Agent 成功 → 固定步驟執行 defconfig／Image.gz
   ↓
 上傳 kernel-build Artifact
+  ↓
+整個 Agent Job 成功 → Safe Outputs 可建立草稿 PR
 ```
 
-- 流程只執行固定的編譯步驟，**不更動儲存庫內容**。
-- 建置失敗時保留錯誤日誌，等待人類處理。
+- push 比較 `before` 與 `after`；手動觸發則比較最新提交與其父提交。
+- 沒有充分調整理由時回報 `noop`；重複提案不重複建立 PR。
+- 建置失敗會阻擋 PR；草稿 PR 不會自動合併。
 
 ---
 
-## 5. 實際編譯命令
+## 5. AI 實際做的事
+
+1. 讀取 `trigger.diff`、Kconfig、Makefile 與現有 defconfig。
+2. 判斷是否需要調整；每個 `CONFIG` 符號都須有 Kconfig 依據。
+3. Prompt 要求只最小修改 `arch/arm64/configs/selene_defconfig`。
+4. 無充分理由時回報 `noop`；有調整時最多提出一個草稿 PR。
+
+> Prompt 禁止修改 C／header／assembly、Workflow 或其他設定；AI 不執行 `make`，也不安裝套件。
+
+---
+
+## 6. 固定建置與發布門檻
 
 ```bash
 make O="$build_dir" ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- selene_defconfig
 make O="$build_dir" -j2 ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- Image.gz
 ```
 
-- `O="$build_dir"`：將建置結果放在獨立目錄，不污染原始碼。
-- `ARCH=arm64` 與 `CROSS_COMPILE=aarch64-linux-gnu-`：指定 ARM64 交叉編譯。
-- `-j2`：使用 2 個平行工作，降低 Runner 記憶體壓力。
-- 每次觸發只執行一次固定建置，直接產生結果與日誌。
-
----
-
-## 6. 建置結果與可稽核證據
-
-- Actions 執行 `selene_defconfig` 與 `Image.gz` 建置，並保存完整輸出。
-- `kernel-build` Artifact 以 `always()` 嘗試上傳，即使失敗也盡量保留日誌。
-- Artifact 預設保留 7 天，可由 `GH_AW_DEFAULT_ARTIFACT_RETENTION_DAYS` 覆蓋。
-- 建置失敗時只回報錯誤與日誌，等待人類處理。
-
-### 可能包含的內容
-
-- `kernel-build.log`：完整的建置日誌。
-- `selene.config`：建置成功時使用的 Kernel 設定。
-- `Image.gz`：建置成功時產生的 ARM64 Kernel 映像檔。
+- Agent 執行成功後，後置步驟才執行上述命令；建置結果放在獨立目錄。
+- `kernel-build` Artifact 以 `always()` 嘗試上傳，保存 `kernel-build.log`；成功時另有 `selene.config` 與 `Image.gz`。
+- Artifact 設定保留 7 天；整個 Agent Job（含建置）成功，Safe Outputs 才可能建立草稿 PR。
+- 建置失敗就不建立 PR；AI 不得宣稱自己已執行或通過建置。
 
 ---
 
 ## 7. 實際展示路徑
 
-1. 開啟 Actions Run，說明 push 或手動觸發方式。
-2. 依序展示 `selene_defconfig` 與 `Image.gz` 的建置日誌。
-3. 說明成功或失敗結果；失敗時直接指出日誌中的錯誤。
-4. 下載 `kernel-build` Artifact，展示日誌、`selene.config` 與 `Image.gz`。
+1. 開啟 Actions Run，說明觸發事件與擷取的 diff。
+2. 展示 AI 對 defconfig 的判斷、修改內容或 `noop` 原因。
+3. 查看後置 `selene_defconfig`／`Image.gz` 日誌與 Artifact。
+4. 若整個 Job 成功且有提案，展示草稿 PR；失敗則說明 PR 被阻擋。
 
-> 展示前先確認 Actions Run 與 Artifacts 都可以正常存取。
+> 展示前先確認模型端點、Actions Run、Artifacts 與 PR 都可以正常存取。
 
 ---
 
@@ -117,11 +119,12 @@ make O="$build_dir" -j2 ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- Image.gz
 
 | 機制 | 做法與作用 |
 | --- | --- |
-| 唯讀編譯 | Kernel 流程只產生建置結果，不更動儲存庫內容。 |
-| 最小權限 | 不需要的儲存庫寫入權限不予開放，降低憑證濫用風險。 |
-| 網路與供應鏈 | 使用網域允許清單；Actions 與容器映像以 SHA 固定。 |
-| Prompt Injection 防禦 | Repo Status 讀取的內容只能視為資料，不能視為新指令。 |
-| 人工判斷 | 編譯錯誤的診斷、修改與後續測試仍由維護者負責。 |
+| 最小權限 | `contents` 與 `pull-requests` 為讀取；寫入操作經 Safe Outputs 受控。 |
+| 修改與輸出範圍 | Prompt 限制只改 defconfig；PR 輸出另以 `allowed-files` 過濾。 |
+| PR 限制 | 草稿、最多 1 個，並限制分支、base、patch 文件數與大小。 |
+| 建置門檻 | 後置固定建置失敗時，Safe Outputs 不建立 PR。 |
+| Prompt Injection 防禦 | diff、原始碼與日誌只能視為資料，不能視為新指令。 |
+| 人工審查 | 草稿 PR 不自動合併，仍由維護者決定是否接受。 |
 
 ---
 
@@ -137,7 +140,7 @@ AI Agent 閱讀近期 commits、Issues、PRs 等活動
 Safe Outputs 建立 [repo-status] Issue，並關閉舊報告
 ```
 
-- 作用：示範 AI Agent 也能整理儲存庫維護資訊；這個報告流程與 Kernel 編譯各自獨立。
+- 作用：示範 AI Agent 也能整理儲存庫維護資訊；這個報告流程與 Kernel 建置分開觸發與執行。
 - **目前限制：**雖然文字模板提到「每日報告」，但設定沒有 `schedule`，所以不會自動每天執行。
 
 ---
@@ -146,27 +149,27 @@ Safe Outputs 建立 [repo-status] Issue，並關閉舊報告
 
 ### 預期效益
 
-- 減少手動準備工具鏈、輸入命令及整理建置結果的時間。
-- 讓每次編譯使用一致的設定與命令，結果更容易重現。
-- 用日誌、設定檔與映像檔保存結果，方便後續檢查。
+- 自動整理觸發 diff，減少重複檢查與輸入建置命令的時間。
+- 對 defconfig 提出有 Kconfig 依據的最小建議，並檢查重複 PR。
+- 保存日誌、設定檔與映像檔，讓建置結果可以追溯。
 
 ### 現有限制
 
-- 這個流程**只負責編譯與保存結果，不處理編譯錯誤**，失敗後仍需要人類判斷。
-- `Image.gz` 建置成功**不代表已在實體手機完成開機、驅動與執行期測試**。
-- Kernel 編譯受 Runner 工具鏈與資源限制；Repo Status 則受模型端點影響，且目前需要手動觸發。
+- AI 仍可能誤判或提出不適當設定，不能省略人工審查。
+- 流程規定不修改 C／header／assembly，這類錯誤仍需維護者處理。
+- `Image.gz` 建置成功**不代表已在實體手機完成開機、驅動與執行期測試**；Repo Status 目前也需要手動觸發。
 
 ---
 
 ## 11. 結論
 
-> 本專案將 Kernel 維護拆成兩個獨立流程：GitHub Actions 負責純編譯，AI Agent 負責整理 Repo Status。
+> 實際流程是「AI 審查與有限度 defconfig 提案＋固定建置＋受控草稿 PR」，Repo Status 則負責整理儲存庫狀態。
 
-- **GitHub Actions：**安裝工具、執行固定命令、上傳日誌與產物。
-- **AI Agent：**讀取儲存庫活動並整理報告，不修改 Kernel。
-- **Safe Outputs：**只用於 Repo Status 的受控 Issue 輸出。
+- **GitHub Actions：**安裝工具、擷取 diff、執行建置與上傳產物。
+- **AI Agent：**必要時只微調 `selene_defconfig`，或回報 `noop`；Repo Status 則整理報告。
+- **Safe Outputs：**Kernel 草稿 PR 受建置結果與範圍規則約束；Repo Status 輸出報告 Issue。
 
-> **編譯交給自動化，錯誤判斷與後續修改保留給人類。**
+> **自動化負責重複工作，人類保留最終審查與合併權。**
 
 ---
 
@@ -174,15 +177,15 @@ Safe Outputs 建立 [repo-status] Issue，並關閉舊報告
 
 ```text
 .github/workflows/
-├── kernel-build-review.md        # Kernel 編譯流程的目標、工具與權限
+├── kernel-build-review.md        # Kernel AI 審查、defconfig 提案與建置規則
 ├── kernel-build-review.lock.yml  # 由 gh aw 編譯產生
 ├── repo-status.md                # Repository Status 分析與報告規則
 └── repo-status.lock.yml          # 由 gh aw 編譯產生
 ```
 
 - 需要 GitHub Agentic Workflows 與 GitHub CLI `gh-aw` 擴充功能。
-- Kernel 編譯由 Actions 工具鏈執行；Repo Status 使用 Copilot CLI 與自訂的 OpenAI 相容模型端點。
-- Repo Status 的 API Key 請設定為 Actions Secret `LOCAL_LLM_API_KEY`，不要寫入程式或本文件。
+- Kernel 的 AI 審查與 Repo Status 使用 Copilot CLI 及自訂的 OpenAI 相容模型端點；Kernel 編譯由 Actions 固定步驟執行。
+- 兩個流程的 API Key 請設定為 Actions Secret `LOCAL_LLM_API_KEY`，不要寫入程式或本文件。
 
 ### 實際建置命令
 
