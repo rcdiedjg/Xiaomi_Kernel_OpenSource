@@ -67,6 +67,15 @@ tools:
 safe-outputs:
   mentions: false
   allowed-github-references: []
+  # Failure analysis is handled by the dedicated workflow_run consumer so that
+  # each failed build produces one evidence-based issue, not generic duplicates.
+  report-failure-as-issue: false
+  report-failed-jobs: false
+  report-missing-tool: false
+  report-missing-data: false
+  report-incomplete: false
+  threat-detection:
+    report-as-issue: false
   create-issue: false
   create-pull-request:
     title-prefix: "[kernel-build] "
@@ -213,4 +222,6 @@ jobs:
   - On success, `.config` and `Image.gz`.
 - The safe-output job runs only when the entire agent job, including the build,
   succeeds.
-- A build failure therefore prevents PR creation.
+- A build failure therefore prevents PR creation and triggers the separate
+  `Selene kernel build failure analysis` workflow, which preserves the evidence
+  and opens one analysis issue for the failed run.
