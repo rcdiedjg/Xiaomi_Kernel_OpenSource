@@ -259,3 +259,7 @@ Please read the Documentation/process/changes.rst file, as it contains the
 requirements for building and running the kernel, and information about
 the problems which may result by upgrading your kernel.
 ```
+
+---
+
+https://hackmd.io/@rcdiedjg/SyF-0VlG7g
